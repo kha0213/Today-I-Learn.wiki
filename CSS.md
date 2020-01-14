@@ -40,9 +40,9 @@ ul,ol{}이러면 둘 다 적용
 </pre>
 ## 4.pseudo class selector(가상 클래스 선택자)
 <pre>
-link 방문한 적이 없는 링크
-visited 방문한 적이 있는 링크
-hover 마우스를 롤오버 했을 때
-active 마우스를 클릭했을 때
-focus 탭 키를 눌러보면 focusing 된 상태 focus는 스타일 끝에 쓰자
+link : 방문한 적이 없는 링크
+visited : 방문한 적이 있는 링크
+hover : 마우스를 롤오버 했을 때
+active : 마우스를 클릭했을 때
+focus : 탭 키를 눌러보면 focusing 된 상태 focus는 스타일 끝에 쓰자
 </pre>
