@@ -46,4 +46,5 @@ pattern : 조건을 사용한 일반식 표시 --정규표현식 ex(\d{3}-\d{3,4
 &lt;/script&gt;
 &lt;form action="주소" onsubmit="return chk()" name="frm"&gt; //onsubmit는 함수 chk()는 메소드로 이해하자
                                                        //name을 꼭 설정해야 이용가능하다.
-</pre>   //이런식으로 유효성 체크한다
+//이런식으로 유효성 체크한다
+</pre>   
