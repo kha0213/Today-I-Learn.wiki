@@ -27,11 +27,14 @@ EX) li{ color : red ; text-decoration:underline; }
 </pre>
 ## 2.ID 선택자
 <pre>
-body에 두개의 li가 있을때 
- &lt;li&gt;개발&lt;/li&gt;
- &lt;li&gt;구현&lt;/li&gt;
-'구현'에만 Design 하고 싶을 때 id선언을 하자
+body에 여러개의 li가 있을 때 특정한 하나에 디자인 하고 싶을 때 id선언을 하자
+구현이란 li를 속성변환하고싶으면
 &lt;li id="dodo"&gt;구현&lt;/li&gt; body에 이렇게 하고
 style(CSS) 부분에 #dodo{color:red;} 하면 된다.
-
+</pre>
+## 3.parent_child 선택자
+<pre>
+ul li{border:1px solid red;} 이러면 ul 밑의 ol만 적용되고
+ul>li{} 하면 ul바로 밑에있는 ol만 적용된다.
+ul,ol{}이러면 둘 다 적용
 </pre>
