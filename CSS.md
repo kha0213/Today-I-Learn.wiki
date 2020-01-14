@@ -1,6 +1,6 @@
 200115 CSS
 ==========
-[go to [Visual_Studio home]](https://github.com/kha0213/VisualStudio/wiki)
+#### [VisualStudio메인으로 가기](https://github.com/kha0213/VisualStudio)
 ## 0.HTML과 CSS를 연결해주는 방법
 <pre>
 &lt;head&gt;
