@@ -25,3 +25,13 @@ EX) li{ color : red ; text-decoration:underline; }
 3. red,underline : 속성의 value
 4. ; 메소드 끝
 </pre>
+## 2.ID 선택자
+<pre>
+body에 두개의 li가 있을때 
+ &lt;li&gt;개발&lt;/li&gt;
+ &lt;li&gt;구현&lt;/li&gt;
+'구현'에만 Design 하고 싶을 때 id선언을 하자
+&lt;li id="dodo"&gt;구현&lt;/li&gt; body에 이렇게 하고
+style(CSS) 부분에 #dodo{color:red;} 하면 된다.
+
+</pre>
