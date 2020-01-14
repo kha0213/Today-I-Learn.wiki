@@ -48,3 +48,16 @@ focus : 탭 키를 눌러보면 focusing 된 상태 focus는 스타일 끝에 �
 </pre>
 ## 5. inheritance
 [상속 유무 정리](https://www.w3.org/TR/CSS21/propidx.html)
+그냥 상속 되는지 안되는지 외우지말고 찾아보고, 생각해보자
+## 6. Cascading Style Sheet
+<pre>
+[CSS]이다.
+Cascading은 우선순위에 대한 개념이다.
+1.style attribute
+2.id selector
+3.class selector
+4.tag selector
+순으로 영향을 받는다. 생각해보자
+더 포괄적인 개념이 우선순위가 낮고. 디테일한 것이 우선순위가 높다.
+(적용이 적은 쪽이 우선순위가 높다)
+</pre> 
