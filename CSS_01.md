@@ -70,13 +70,17 @@ focus : 탭 키를 눌러보면 focusing 된 상태 focus는 스타일 끝에 �
 </pre>
 
 ## 6. sibling selector(동위 선택자)
+<pre>
 +,~ 두 개가 있다.
 h3 ~ div {   } 하면 h3과 같은 위치에 있는 div를 모두 말한다. (같은 위치라도 h3 이후에 있는 div만 적용)
 h3 + div {   } 하면 h3과 같은 위치에 있는 div중 바로 다음 한 개만 말한다.
+</pre>
 ## 7. inheritance
+<pre>
 https://www.w3.org/TR/CSS21/propidx.html<br>
 (상속 유무 사이트 정리)
 그냥 상속 되는지 안되는지 외우지말고 찾아보고, 생각해보자
+</pre>
 ## 8. Cascading
 <pre>
 [CSS]이다.
