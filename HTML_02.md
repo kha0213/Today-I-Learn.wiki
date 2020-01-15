@@ -1,6 +1,6 @@
 200115 HTML_02
 ============
-#### [Today_I_Learn으로 가기](https://github.com/kha0213/VisualStudio)
+#### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ## 1.form태그
 <pre>
   &lt;form action="주소" method="get"&gt;   //action에 summit한 후 넘어갈 주소 입력
