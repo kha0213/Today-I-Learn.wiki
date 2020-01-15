@@ -95,3 +95,6 @@ Cascading은 우선순위에 대한 개념이다.
 
 ★★우선순위를 무시하고 적용하고 싶을 때 !important 붙이면 무조건 우선순위가 제일이 된다.
 </pre> 
+
+
+ ★★★★★★ Style에 box-sizing:border-box; 를 전체에다 주면 사이즈 계산이 쉽다
