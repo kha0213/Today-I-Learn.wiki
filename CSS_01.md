@@ -1,7 +1,7 @@
 200115 CSS_01
 ==========
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/VisualStudio)
-## ●.HTML과 CSS를 연결해주는 방법
+## ●.HTML과 CSS 적용 위치
 <pre>
 &lt;head&gt;
     &lt;meta charset="utf-8" /&gt;
