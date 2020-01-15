@@ -1,6 +1,6 @@
 200114 HTML_01
 ======
-#### [Today_I_Learn으로 가기](https://github.com/kha0213/VisualStudio)
+#### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ### 0.HTML cheat sheet
 ![html_cheat_sheet](https://user-images.githubusercontent.com/56239469/72397100-212b8d80-3782-11ea-9cb2-c45ea14091ee.jpg)
 ### 1.HTML 구조
