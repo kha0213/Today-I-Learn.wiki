@@ -18,7 +18,8 @@
 
 &lt;/body&gt;
 </pre>
-## 0. CSS_
+
+## 0. CSS_cheat_sheet
 ![css_cheat_sheet](https://user-images.githubusercontent.com/56239469/72398588-c8aabf00-3786-11ea-8c67-491b4d67e6bf.jpg)
 ## 1.Selector_Declaration
 <pre>
