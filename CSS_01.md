@@ -77,7 +77,7 @@ h3 + div {   } 하면 h3과 같은 위치에 있는 div중 바로 다음 한 개
 </pre>
 ## 7. inheritance
 <pre>
-https://www.w3.org/TR/CSS21/propidx.html<br>
+[https://www.w3.org/TR/CSS21/propidx.html](https://www.w3.org/TR/CSS21/propidx.html)<br>
 (상속 유무 사이트 정리)
 그냥 상속 되는지 안되는지 외우지말고 찾아보고, 생각해보자
 </pre>
