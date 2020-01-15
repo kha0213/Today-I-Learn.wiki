@@ -1,7 +1,7 @@
 200115 CSS_01
 ==========
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/VisualStudio)
-## 0.HTML과 CSS를 연결해주는 방법
+## ●.HTML과 CSS를 연결해주는 방법
 <pre>
 &lt;head&gt;
     &lt;meta charset="utf-8" /&gt;
@@ -18,6 +18,8 @@
 
 &lt;/body&gt;
 </pre>
+## 0. CSS_
+![css_cheat_sheet](https://user-images.githubusercontent.com/56239469/72398588-c8aabf00-3786-11ea-8c67-491b4d67e6bf.jpg)
 ## 1.Selector_Declaration
 <pre>
 EX) li{ color : red ; text-decoration:underline; }
