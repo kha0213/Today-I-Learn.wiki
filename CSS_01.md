@@ -22,7 +22,7 @@
 ## 0. CSS_cheat_sheet
 ![css_cheat_sheet](https://user-images.githubusercontent.com/56239469/72400530-e3803200-378c-11ea-930e-5b26bda37ccd.jpg)
 
-## 1.Selector_Declaration
+## 1.Selector_Declaration(선택자 정의)
 <pre>
 EX) li{ color : red ; text-decoration:underline; }
 1. color,text-decoration : 속성
@@ -31,7 +31,7 @@ EX) li{ color : red ; text-decoration:underline; }
 4. ; 메소드 끝
 </pre>
 
-## 2.ID 선택자
+## 2.ID selector(id 선택자)
 <pre>
 body에 여러개의 li가 있을 때 특정한 하나에 디자인 하고 싶을 때 id선언을 하자
 구현이란 li를 속성변환하고싶으면
@@ -39,7 +39,7 @@ body에 여러개의 li가 있을 때 특정한 하나에 디자인 하고 싶�
 style(CSS) 부분에 #dodo{color:red;} 하면 된다.
 </pre>
 
-## 3.parent_child 선택자
+## 3.parent_child selector(부모 자식 선택자)
 <pre>
 ul li{border:1px solid red;} 이러면 ul 밑의 ol만 적용되고
 ul>li{} 하면 ul바로 밑에있는 ol만 적용된다.
@@ -69,7 +69,7 @@ active : 마우스를 클릭했을 때
 focus : 탭 키를 눌러보면 focusing 된 상태 focus는 스타일 끝에 쓰자
 </pre>
 
-## 6. sibling selector
+## 6. sibling selector(동위 선택자)
 +,~ 두 개가 있다.
 h3 ~ div {   } 하면 h3과 같은 위치에 있는 div를 모두 말한다. (같은 위치라도 h3 이후에 있는 div만 적용)
 h3 + div {   } 하면 h3과 같은 위치에 있는 div중 바로 다음 한 개만 말한다.
