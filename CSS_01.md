@@ -54,7 +54,7 @@ focus : 탭 키를 눌러보면 focusing 된 상태 focus는 스타일 끝에 �
 https://www.w3.org/TR/CSS21/propidx.html<br>
 (상속 유무 사이트 정리)
 그냥 상속 되는지 안되는지 외우지말고 찾아보고, 생각해보자
-## 6. Cascading Style Sheet
+## 6. Cascading
 <pre>
 [CSS]이다.
 Cascading은 우선순위에 대한 개념이다.
