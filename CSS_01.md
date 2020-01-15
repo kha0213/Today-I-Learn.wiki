@@ -20,7 +20,7 @@
 </pre>
 
 ## 0. CSS_cheat_sheet
-![css_cheat_sheet](https://user-images.githubusercontent.com/56239469/72398588-c8aabf00-3786-11ea-8c67-491b4d67e6bf.jpg)
+![css_cheat_sheet](https://user-images.githubusercontent.com/56239469/72400530-e3803200-378c-11ea-930e-5b26bda37ccd.jpg)
 ## 1.Selector_Declaration
 <pre>
 EX) li{ color : red ; text-decoration:underline; }
