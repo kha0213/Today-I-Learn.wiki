@@ -1,6 +1,6 @@
 200115 CSS_01
 ==========
-#### [Today_I_Learn으로 가기](https://github.com/kha0213/VisualStudio)
+#### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ## ●.HTML과 CSS 적용 위치
 <pre>
 &lt;head&gt;
