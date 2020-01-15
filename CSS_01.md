@@ -60,6 +60,8 @@ ex) input[type^='l'] input 중 type이 l로 끝
 
 ## 5.pseudo class selector(가상 클래스 선택자)
 <pre>
+사용법 뒤에 : 을 입력하고 메소드 입력한다.
+ex) table:hover{ }
 link : 방문한 적이 없는 링크
 visited : 방문한 적이 있는 링크
 hover : 마우스를 롤오버 했을 때
