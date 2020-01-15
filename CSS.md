@@ -48,7 +48,8 @@ active : 마우스를 클릭했을 때
 focus : 탭 키를 눌러보면 focusing 된 상태 focus는 스타일 끝에 쓰자
 </pre>
 ## 5. inheritance
-[https://www.w3.org/TR/CSS21/propidx.html--상속 (유,무) 정리사이트](https://www.w3.org/TR/CSS21/propidx.html)
+[https://www.w3.org/TR/CSS21/propidx.html--상속 (유,무) 정리사이트]<br>
+(https://www.w3.org/TR/CSS21/propidx.html)
 그냥 상속 되는지 안되는지 외우지말고 찾아보고, 생각해보자
 ## 6. Cascading Style Sheet
 <pre>
