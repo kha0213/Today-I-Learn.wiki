@@ -2,7 +2,7 @@
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/VisualStudio)
 ## 1.div와 swan
-
+![body구조](https://user-images.githubusercontent.com/56239469/72396605-91d1aa80-3780-11ea-9a48-3d48dc884747.jpg)
 ## 2.시멘틱 태그
 ● <header>
 위에서 언급한 <head>는 <html>바로 밑에 쓰이지만 <header>는 <body>안에 있기 때문에 둘은 전혀 다릅니다. <header>는 주로 머리말, 제목을 표현하기 위해 쓰입니다.  
