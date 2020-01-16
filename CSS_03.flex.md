@@ -15,3 +15,9 @@ layout을 table, float로 하다가 보다 편하고 직관적으로 배치 할 
 -grow : container안에 items을 여백없이 채우고 싶을때 -grow:1;을 한다. (숫자로 차지하는 영역 지정가능)
 -shrink : 화면을 줄일 때 가장 큰 영역이 줄어드는 것이 아닌 끝에서부터 없어지게 함(직관적이지 않음)
 </pre>
+## 2.flex-holy grail layout
+<pre>
+![holy_grail_layout](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HolyGrail.svg/440px-HolyGrail.svg.png)
+성배처럼 모두가 찾는 레이아웃(그냥 가장 기본적인 레이아웃이다)
+깔끔하게 한 눈에 들어오고 여러가지 방법을 이용해 구현할 수 있지만 flex를 이용하는것이 범용성이 좋다
+</pre>
