@@ -20,3 +20,16 @@
 (border:1px solid red; 처럼)
 background: red url('1.png') no-repeat fixed center;
 </pre>
+## 3.background만 투명하게 할 때
+<pre>
+부모 container에 배경이 있고 그 안의 itmes에 내용이 있다고 할 때
+container에 opacity를 주면 자식인 items까지 투명해진다. 배경만 투명하게 하고싶다면
+다음과 같이 하자
+1. container::after를 만든다. (after은 가상요소이다)
+2. 원본의 이미지를 after로 옮긴다.
+3. after를 position을 absolute로 weith와 height를 100%로 top,left를 0으로 한다.
+   (원본과 동일한 크기와 위치를 갖게 함)
+4. z-index 설정으로 원본보다 가상요소를 뒤에 놔둔다.(자동으로 원본 자식보다도 뒤로가진다.)
+5. 마지막으로 가상요소에 opacity를 설정한다. 
+</pre>
+참조: [배경화면만 투명하게_https://codingbroker.tistory.com/58](https://codingbroker.tistory.com/58)
