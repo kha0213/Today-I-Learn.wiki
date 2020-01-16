@@ -17,6 +17,9 @@ display 에는 두 가지 속성이 있다.
 inline : default 값으로 해당부분이 차지하는 만큼만 박스로 쳐져 있다. 자동 줄바꿈 되지 않는다.
 block : 해당부분 줄 전체에 박스가 쳐져있다. 자동 줄바꿈 된다. ex)h1, li
 none : 박스가 생성되지 않는다. 따라서 공간을 차지하지 않는다.
+(display:none; 와 visibility:hidden; 은 서로 다르다 
+none은 아예 박스가 없어져서 내용과 공간이 다 없어지고
+hidden은 내용이 보이지 않을 뿐이라 해당 공간은 남아있다)
 따라서 li를 왼쪽으로 길게 쓰려면 inline으로 바꾸어주거나 float:left를 주면 된다.
 </pre>
 
