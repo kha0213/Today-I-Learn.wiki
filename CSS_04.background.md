@@ -29,6 +29,7 @@ container에 opacity를 주면 자식인 items까지 투명해진다. 배경만 
 2. 원본의 이미지를 after로 옮긴다.
 3. after를 position을 absolute로 weith와 height를 100%로 top,left를 0으로 한다.
    (원본과 동일한 크기와 위치를 갖게 함)
+3-1. content:"";도 추가한다.(이미지만 가지고 있기 위해)
 4. z-index 설정으로 원본보다 가상요소를 뒤에 놔둔다.(자동으로 원본 자식보다도 뒤로가진다.)
 5. 마지막으로 가상요소에 opacity를 설정한다. 
 </pre>
