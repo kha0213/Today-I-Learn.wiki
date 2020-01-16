@@ -21,3 +21,13 @@ layout을 table, float로 하다가 보다 편하고 직관적으로 배치 할 
 성배처럼 모두가 찾는 레이아웃(그냥 가장 기본적인 레이아웃이다)
 깔끔하게 한 눈에 들어오고 여러가지 방법을 이용해 구현할 수 있지만 flex를 이용하는것이 범용성이 좋다
 </pre>
+## 3.multi column
+신문같이 내용이 많은 매체에 단을 나누어 사용자가 보기 편하게 하는 방법이다.
+<pre>
+column-count:2; (2단으로 된다)
+column-width:200px; (200px단위로 단을 나눠준다)
+column-gap:10px; (각 단 사이의 간격)
+column-rule-style: (solid,dashed...); (각 단 사이의 구분선 width나 color로 색깔까지 지정 가능하다)
+[중요!!!] column-span: all; 을 통해 컬럼에 구애받지 않는 글 생성가능 (중간에 큰 글씨로 주제가 필요하거나 할 떄) 
+text-align:justify; 자간을 조정하여 글이 꽉차게 만든다. (보기 이쁘다)
+</pre>
