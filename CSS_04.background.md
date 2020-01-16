@@ -13,3 +13,10 @@
 5-2. -size:cover; 화면에 이미지를 꽉차게 한다(이미지가 짤릴 수 있음)
 5-3. -size:contain; 화면에 모든 이미지가 들어간다(박스안에 여유공간 생김)
 </pre>
+
+## 2.background 축약형
+<pre>
+위의 메소드를 일일히 하는것이 아니라 한 번에 지정할 수 있다
+(border:1px solid red; 처럼)
+background: red url('1.png') no-repeat fixed center;
+</pre>
