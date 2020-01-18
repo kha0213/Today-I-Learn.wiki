@@ -7,8 +7,8 @@
 transition-duration : 변경시간
 transition-property : transition을 적 property
 transition-delay : 몇 초 후에 transition이 작하는가
----- 이걸 한번에 
-transition:(변경할 효과) (변경할 시간)으로 쓴다
+이걸 한번에 축약하여 쓸 수 있다.
+transition:(property) (duration)으로 쓴다. 효과가 여러개 일 때 , 를 쓴다
 ex) transtion:all 0.1s  (모든 효과를 0.1초동안 변경되도록함)
 ex2) transtion:font-size transform
 </pre>
