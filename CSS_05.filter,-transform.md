@@ -26,7 +26,7 @@ opacity(%) : 이미지에 투명도 적용
 ## 2.transform
 [[참고]_transform예제](https://www.opentutorials.org/course/2418/13684)
 <pre>
-보통 hover상태에서 변화를 줄 때 많이 이용한다.
+포토샵으로 변경하는것 같은 변화를 줄 때 많이 이용한다.
 띄어쓰기로 여러개의 transform을 한 번에 이용 할 수 있다.
 이 이외에도 여러가지 명령어가 있다.
 translate(x,y)	요소의 위치를 X축으로 x만큼, Y축으로 y만큼 이동시킨다.	
