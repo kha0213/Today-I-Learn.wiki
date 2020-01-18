@@ -13,14 +13,15 @@
 ## 1.filter
 <pre>
 filter : 필터효과를 적용한다
-            blur(px) : 이미지를 흐리게 한다
-            brightness(%) : 이미지의 밝기를 변경한다
-            contrast(%) : 이미지의 대비를 변경한다
-            drop-shadow(x-offset y-offset blur color) : 이미지에 그림자를 추가한다
-            grayscale(%) : 이미지에  흑백효과를 적용한다
-            hue-rotate(deg) : 이미지에 색상환의 각도를 지정
-            invert(%) : 이미지 반전
-            opacity(%) : 이미지에 투명도 적용
+아래에 여러가지 명령어가 있다.
+blur(px) : 이미지를 흐리게 한다
+brightness(%) : 이미지의 밝기를 변경한다
+contrast(%) : 이미지의 대비를 변경한다
+drop-shadow(x-offset y-offset blur color) : 이미지에 그림자를 추가한다
+grayscale(%) : 이미지에  흑백효과를 적용한다
+hue-rotate(deg) : 이미지에 색상환의 각도를 지정
+invert(%) : 이미지 반전
+opacity(%) : 이미지에 투명도 적용
 </pre>
 ## 2.transform
 [[참고]_transform예제](https://www.opentutorials.org/course/2418/13684)
