@@ -4,3 +4,9 @@
 ## 1.function
 <pre>
 </pre>
+## 2.가변인자함수
+<pre>
+</pre>
+## 3.내부함수
+<pre>
+</pre>
