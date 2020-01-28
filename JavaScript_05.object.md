@@ -25,8 +25,10 @@ ex) for(var key in student){//student라는 객체일 시
 }
 </pre>
 ## 4.생성자함수
+[[참조] 생성자함수 설명](https://www.zerocho.com/category/JavaScript/post/573c2acf91575c17008ad2fc)
 <pre>
 //생성자함수 이름은 대문자로 시작한다.
+java에서와 마찬가지로 var obj = new 생성자(인자1,인자2,...); 로 만들면 된다.
 </pre>
 ## 5.prototype
 <pre>
