@@ -25,6 +25,7 @@ var re = /ab/; 면 ab를 패턴화 한 것이다.
 /a./ 이면 a다음에 어떤문자든지 하나 올 수 있다.
 </pre>
 ## 4.정규표현식 method
+![정규표현식_method](https://user-images.githubusercontent.com/56239469/73263988-13134d80-4215-11ea-8328-51be7e7354ae.png)
 <pre>
 정규표현식의 활용은 크게 3가지로 나뉜다.
 추출,찾기,치환
