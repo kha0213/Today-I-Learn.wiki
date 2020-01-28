@@ -3,7 +3,8 @@
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ***
 [[생활코딩]정규표현식이란?](https://opentutorials.org/course/909/5142)<br>
-[[참조]정규표현식 설명](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/%EC%A0%95%EA%B7%9C%EC%8B%9D)<br>
+[[참조]정규표현식 뜻 설명](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/%EC%A0%95%EA%B7%9C%EC%8B%9D)<br>
+[[참조]정규표현식 기호설명](https://heropy.blog/2018/10/28/regexp/)
 [정규표현식 테스트 사이트](http://gskinner.com/RegExr/)<br>
 [정규표현식을 시각화해서 보여주는 도구](http://www.regexper.com/)<br>
 [정규표현식의 도움말과  사례](http://www.regexr.com/)
