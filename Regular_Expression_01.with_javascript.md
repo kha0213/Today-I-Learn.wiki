@@ -15,3 +15,27 @@
 (2) RegExp 객체의 생성자 함수를 호출하는 방법이다.
     ex) var re = new RegExp("ab+c");
 </pre>
+## 3.정규표현식에서의 특수문자
+<pre>
+var re = /ab/; 면 ab를 패턴화 한 것이다.
+/a./ 이면 a다음에 어떤문자든지 하나 올 수 있다.
+</pre>
+## 4.정규표현식 method
+<pre>
+정규표현식의 활용은 크게 3가지로 나뉜다.
+추출,찾기,치환
+RegExp라는 패턴을 만들었다고 가정하자.
+(1)RegExp.exec(string);
+string 안의 RegExp의 패턴을 찾아 배열로 추출한다. 없으면 null값이 리턴된다.
+
+(2)RegExp.test(string);
+string 안의 RegExp의 패턴이 있으면 true, 없으면 false를 리턴한다.
+
+(3)string.match(RegExp);
+exec랑 비슷하지만 string객체로 시작하는것이 다르다.
+string 안의 RegExp의 패턴을 찾아 배열로 추출한다. 없으면 null값이 리턴된다.
+
+(4)string.replace(RegExp, 'A');
+치환이다. string안의 RegExp패턴대신에 A로 치환한다.
+</pre>
+
