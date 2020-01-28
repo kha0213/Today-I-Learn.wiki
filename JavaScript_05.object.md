@@ -20,6 +20,9 @@ key : value 값으로 입력한다
 <pre>
 보통 for in문으로 출력하고 toString를 오버라이딩해서 
 원하는 내용을 쉽게 출력할수도 있다.
+ex) for(var key in student){//student라는 객체일 시
+    document.write(key+student[key]);
+}
 </pre>
 ## 4.생성자함수
 <pre>
