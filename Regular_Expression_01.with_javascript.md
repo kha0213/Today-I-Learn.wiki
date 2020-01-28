@@ -9,9 +9,9 @@
 자바스크립트에서, 정규 표현식 또한 객체이다. 
 여기선 javascript에서의 정규표현식만 공부해보겠다
 </pre>
-## 2.정규표현식 사용법
+## 2.정규표현식 패턴만들기
 <pre>
-(1)/로 감싸는 패턴이다. ex) var re = /ab+c/;
-(2)RegExp 객체의 생성자 함수를 호출하는 방법이다.
-ex) var re = new RegExp("ab+c");
+(1) /로 감싸는 패턴이다. ex) var re = /ab+c/;
+(2) RegExp 객체의 생성자 함수를 호출하는 방법이다.
+    ex) var re = new RegExp("ab+c");
 </pre>
