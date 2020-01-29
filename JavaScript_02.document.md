@@ -41,3 +41,9 @@ forms , images, links 등등 많은 선택을 할 수 있다.
 필요할 때 검색하면서 하자
 </pre>
 [[참조]http://tcpschool.com/javascript/js_dom_document](http://tcpschool.com/javascript/js_dom_document)
+
+## 3.document 화면에 추가하는방법
+<pre>
+.createElement('h1'); // h1태그를 추가(추가 후 등록해야한다.
+h1.appendChild(child); // h1에 child를 추가(child는 이미지도, 텍스트도 가능하다)
+</pre>
