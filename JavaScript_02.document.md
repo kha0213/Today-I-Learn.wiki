@@ -16,10 +16,11 @@ Document객체는 웹 페이지 그 자체를 의미한다.
 </pre>
 ### 2-1.HTML 요소의 선택
 <pre>
+여러개를 선택할 수 있는 경우는 무조건 배열로 가져온다!!
+(**하나만 선택하는 상태여도 배열로 가져온다.)
 document.getElementsByTagName(tag이름) : 해당 tag를 모두 선택
 document.getElementById(id이름) : 해당 id의 요소를 선택함.
 document.getElementsByClassName(class이름) : 해당 클래스에 속한 요소를 모두 선택함
-**하나만 선택하는 상태여도 배열로 가져온다.
 document.getElementByName(name속성값) :	해당 name 속성값을 가지는 요소를 모두 선택함.
 document.querySelector(선택자) : 해당 선택자로 선택되는 요소를 하나 선택함.
 document.querySelectorAll(선택자) : 해당 선택자로 선택되는 요소를 모두 선택함.
