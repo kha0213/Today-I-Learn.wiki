@@ -12,6 +12,10 @@
 (1)Object
 (2)Function : javascript에서 모든 함수는 Function 객체이다
 (3)Array : 배열관련 객체이다.
+Array.sort();로 정렬할 수 있지만 문자열 정렬이라 숫자 정렬은 콜백함수 지정을 해야한다.
+ex) Array.sort(function(left,right){
+    return right - left;
+});
 (4)String : 문자열 관련 객체이다. 문자열과 관련된 메소드를 가지고 있다.
 (5)Boolean : true or false만 가지고있다. boolean 값으로 변환시켜준다.
 (6)Number : 숫자관련 객체이다. new 연산자를 붙이지 않으면 원시 타입 숫자를
