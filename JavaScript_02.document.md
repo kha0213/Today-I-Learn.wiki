@@ -1,7 +1,7 @@
 200123 JavaScript_02
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
-## 1.document 객체
+## 1.document 객체(DOM객체)
 <pre>
 Document객체는 웹 페이지 그 자체를 의미한다.
 웹 페이지의 HTML 요소와 관련된 작업을 할 때 document 객체부터 시작한다.
