@@ -13,3 +13,4 @@
 (4)screen객체
 (5)document객체
 </pre>
+[document는 여기서 학습](https://github.com/kha0213/Today-I-Learn/wiki/JavaScript_02.document)
