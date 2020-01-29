@@ -9,7 +9,7 @@
 [[참조]표준내장객체설명](https://poiemaweb.com/js-built-in-object)<br>
 ## 1.표준내장객체 종류
 <pre>
-(1)Object
+(1)Object : 최상위 객체이다 모든 객체는 Object의 하위객체이다.
 (2)Function : javascript에서 모든 함수는 Function 객체이다
 (3)Array : 배열관련 객체이다.
 Array.sort();로 정렬할 수 있지만 문자열 정렬이라 숫자 정렬은 콜백함수 지정을 해야한다.
