@@ -1,0 +1,10 @@
+200202 JSP_02
+=============
+#### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
+## 1.request response 뜻
+<pre>
+request란? 웹브라우저를 통해 서버에 어떤 정보를 요청하는것
+사용자가 서버에 요청하는것이라 이해하면 된다.
+response란? 웹브라우저의 요청에 응답하는것을 말함
+서버가 사용자에게 답을 하는거라 이해하면 된다.
+</pre>
