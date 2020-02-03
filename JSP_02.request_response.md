@@ -14,5 +14,6 @@ response란? 웹브라우저의 요청에 응답하는것을 말함
 </pre>
 ## 3.response method
 <pre>
+.setContentType("text/html;charset=utf-8") : 내용타입을 정해준다.
 </pre>
 
