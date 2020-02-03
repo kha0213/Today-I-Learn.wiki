@@ -8,3 +8,11 @@ request란? 웹브라우저를 통해 서버에 어떤 정보를 요청하는것
 response란? 웹브라우저의 요청에 응답하는것을 말함
 서버가 사용자에게 답을 하는거라 이해하면 된다.
 </pre>
+## 2.request method
+<pre>
+.setCharacterEncoding("utf-8") : 인코딩을 바꾼다.(한글이 깨질때 utf-8로 바꿔주면 된다.)
+</pre>
+## 3.response method
+<pre>
+</pre>
+
