@@ -22,5 +22,6 @@ web.xml파일에 다음과 같이 입력한다.
 <pre>
 해당 java파일에
 @WebServlet("/SE1") 이라고 하면 SE1로 자동 mapping이 된다.
+@WebServlet(name = "HelloWorld", urlPatterns = { "/SE1" }) 이렇게 해도 된다.
 이 방법을 많이쓴다
 </pre>
