@@ -8,6 +8,7 @@ URL을 그대로 하면 호스트 밑의 경로가 다 나오게 된다.(패키�
 </pre>
 ## 2.web.xml파일을 이용한 맵핑
 <pre>
+wep-app 사이에 있어야한다.
 web.xml파일에 다음과 같이 입력한다. 
 &lt;servlet&gt;
     &lt;servlet-name&gt;ex&lt;/servlet-name&gt; //가운데ex는 임시이름
