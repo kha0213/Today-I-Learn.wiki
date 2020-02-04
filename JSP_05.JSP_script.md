@@ -48,7 +48,7 @@ Java의 변수 및 method의 반환값을 출력하는 태그
 1)page : 페이지 기본 설정
 &lt;%@ page language="java" contentTpe"text/html;
 charset=utf-8" pageEncoding="utf-8" %&gt;
-2)include : include file 설정
+2)include : include file 설정(외부파일 가져올 때 [ex]공통의header,footer)
 &lt;%@ include file="header.jsp" %&gt;
 3)taglib: 외부 라이브러리 태그 설정
 &lt;%@ taglib url="http://..." prefix="c" %&gt;
