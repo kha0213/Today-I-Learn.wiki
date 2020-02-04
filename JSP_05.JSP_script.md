@@ -1,4 +1,4 @@
-200204 JSP_05
+200205 JSP_05
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ## 0.Servlet과 JSP와의 차이
