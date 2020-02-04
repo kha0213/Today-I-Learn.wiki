@@ -20,10 +20,13 @@ destroy() 종료시
 ### (1)service
 <pre>
 client의 요청이 들어올 때 실행 (service메소드 없으면 doGet or doPost 실행됨)
+보통 사용을 잘 안한다.
 </pre>
 ### (2)init
 <pre>
 객체가 만들어질 때 최초에 한 번 실행
+주로 데이터 서버에 로그인 아이디와 패스워드를 변수에 담을 때 등
+시작 시 필요할 때 이용
 비슷한 내용으로 
 @PostConstruct
 private void postConstruct() {} //postConstruct 메소드 이름은 아무거나 지정
@@ -40,6 +43,7 @@ client의 요청이 post방식으로 들어올 때
 ### (5)destroy
 <pre>
 객체가 메모리에서 해제(끝낼 때)
+주로 자원해제를 한다던가 메소드가 끝나고 반납해야할 때 사용
 비슷한 내용으로
 @PreDestroy
 private void preDestroy() {} //preDestroy메소드 이름은 아무거나 지정
