@@ -30,7 +30,8 @@ mapping정보만 노출되기 때문에 보안에 강하다.
 ## 5.form data receive
 <pre>
 ★★★★ form태그에서 받는 값은 무조건 String이다!!
-request.getParameter("name") : request객체에서 input의 name을 단 하나 return반환된다.(name이 하나이거나 최초의 name을 return할 때 사용)
+request.getParameter("name") : request객체에서 input의 name을 단 하나 
+return한다.(name이 하나이거나 최초의 name을 return할 때 사용)
 request.getParameterValues("name") : 여러개의 데이터를 배열로 받는다.(하나도 배열로 받는다.)
 Enumeration<String> names = request.getParameterNames();
 parameter의 name을 알고 싶을 때 개발자 확인용으로 사용
