@@ -3,19 +3,27 @@
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ## 0.servlet 생성 시 기본 method
 <pre>
+servelt 생성할 때
+init, doGet, doPost, doGet, doPost 등등 메소드를 기본생성 할 수 있다.
+(override해도 됨)
 </pre>
 ## 1.service
 <pre>
+client의 요청이 들어올 때 실행 (service메소드 없으면 doGet or doPost 실행됨)
 </pre>
 ## 2.init
 <pre>
+객체가 만들어질 때 최초에 한 번 실행
 </pre>
 ## 3.doGet
 <pre>
+client의 요청이 get방식으로 들어올 때
 </pre>
 ## 4.doPost
 <pre>
+client의 요청이 post방식으로 들어올 때
 </pre>
 ## 5.destroy
 <pre>
+객체가 메모리에서 해제(끝낼 때)
 </pre>
