@@ -19,6 +19,7 @@ response란? 웹브라우저의 요청에 응답하는것을 말함
 <pre>
 (★한글처리★).setContentType("text/html;charset=utf-8") : 내용타입을 정해준다.
 PrintWriter out = response.getWriter(); : servlet에서 html을 쓰려면 불러와야한다.
+.sendRediect("ex.jsp") : 해당내용을 ex.jsp페이지로 응답한다.
 </pre>
 
 
