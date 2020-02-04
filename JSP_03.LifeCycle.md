@@ -16,7 +16,7 @@ client의 요청이 들어올 때 실행 (service메소드 없으면 doGet or do
 객체가 만들어질 때 최초에 한 번 실행
 비슷한 내용으로 
 @PostConstruct
-	private void postConstruct() {}
+private void postConstruct() {} //postConstruct 메소드 이름은 아무거나 지정
 도 있다. 이것도 객체 생성될 때 실행되는데 init 직후에 실행된다.
 </pre>
 ## 3.doGet
@@ -30,4 +30,8 @@ client의 요청이 post방식으로 들어올 때
 ## 5.destroy
 <pre>
 객체가 메모리에서 해제(끝낼 때)
+비슷한 내용으로
+@PreDestroy
+private void preDestroy() {} //preDestroy메소드 이름은 아무거나 지정
+객체가 메모리에서 끝나기 직전에 실행된다.
 </pre>
