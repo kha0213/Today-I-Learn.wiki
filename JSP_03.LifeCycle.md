@@ -14,6 +14,10 @@ client의 요청이 들어올 때 실행 (service메소드 없으면 doGet or do
 ## 2.init
 <pre>
 객체가 만들어질 때 최초에 한 번 실행
+비슷한 내용으로 
+@PostConstruct
+	private void postConstruct() {}
+도 있다. 이것도 객체 생성될 때 실행되는데 init 직후에 실행된다.
 </pre>
 ## 3.doGet
 <pre>
