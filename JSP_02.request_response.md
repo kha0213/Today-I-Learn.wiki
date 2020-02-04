@@ -10,14 +10,14 @@ response란? 웹브라우저의 요청에 응답하는것을 말함
 </pre>
 ## 2.request method
 <pre>
-.setCharacterEncoding("utf-8") : 인코딩을 바꾼다.(한글이 깨질때 utf-8로 바꿔주면 된다.)
+(★한글처리★).setCharacterEncoding("utf-8") : 인코딩을 바꾼다.(한글이 깨질때 utf-8로 바꿔주면 된다.)
 .getParameter(String) : html의 submit에서 parameter가 하나일 때 이렇게 받아준다.
 .getParameterValues(String[]) : html의 submit에서 select나 checkbox처럼
 여러개인 경우 배열로 받아준다.
 </pre>
 ## 3.response method
 <pre>
-.setContentType("text/html;charset=utf-8") : 내용타입을 정해준다.
+(★한글처리★).setContentType("text/html;charset=utf-8") : 내용타입을 정해준다.
 PrintWriter out = response.getWriter(); : servlet에서 html을 쓰려면 불러와야한다.
 </pre>
 
