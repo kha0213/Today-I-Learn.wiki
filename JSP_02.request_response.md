@@ -11,6 +11,7 @@ response란? 웹브라우저의 요청에 응답하는것을 말함
 ## 2.request method
 <pre>
 .getRemoteAddr(); 웹서버에 연결한 클라이언트의 IP주소
+.getRequestURI() : contextPath/classname 이 리턴된다.
 .getContextPath() : contextPath를 리턴
 (★한글처리★).setCharacterEncoding("utf-8") : 인코딩을 바꾼다.(한글이 깨질때 utf-8로 바꿔주면 된다.)
 .getParameter(String) : name에 해당하는 파라미터 값을 리턴.
