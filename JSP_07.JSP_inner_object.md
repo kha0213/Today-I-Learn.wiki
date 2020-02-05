@@ -4,5 +4,30 @@
 ## 1.JSP 내장객체의 종류
 <pre>
 (1)config
-(2)
+(2)application
+(3)out
+(4)exception
+</pre>
+
+### 2.config
+<pre>
+.getInitParameter("name") : web.xml안에 parameter값을
+가져올 수 있다.
+</pre>
+### 3.application
+<pre>
+context-param값을 가져올때는 application객체로부터
+.getInitParameter()로 가져올 수 있다.
+--application객체의 것은 웹 어플리케이션의 모든 파일에서
+가져 올 수 있다.
+.setAttribute("name","value") : 값 설정
+.getAttribute("name") : 값 가져옴(가져올 때는 무조건 String으로)
+ex) (String)application.getAttribute("name")
+</pre>
+### 4.out
+<pre>
+</pre>
+### 5.exception
+<pre>
+지시어로 
 </pre>
