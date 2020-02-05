@@ -22,3 +22,9 @@ web.xml에 기술하여 실행할 수 있다.
    &lt;url-pattern&gt;url-mapping이름&lt;/url-pattern&gt;
 &lt;/servlet-mapping&gt;
 </pre>
+
+## 2.servlet 초기화 파라미터 @(어노테이션)을 이용
+<pre>
+servlet클래스 위에 @WebServlet 어노테이션을 선언한다.
+그 안에 urlPatterns={"URLmapping"},
+</pre>
