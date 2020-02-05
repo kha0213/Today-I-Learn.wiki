@@ -10,8 +10,11 @@ response란? 웹브라우저의 요청에 응답하는것을 말함
 </pre>
 ## 2.request method
 <pre>
+.getRemoteAddr(); 웹서버에 연결한 클라이언트의 IP주소
+.getContextPath() : contextPath를 리턴
 (★한글처리★).setCharacterEncoding("utf-8") : 인코딩을 바꾼다.(한글이 깨질때 utf-8로 바꿔주면 된다.)
-.getParameter(String) : html의 submit에서 parameter가 하나일 때 이렇게 받아준다.
+.getParameter(String) : name에 해당하는 파라미터 값을 리턴.
+.getParameterNames() : 모든 파라미터 이름을 구함.
 .getParameterValues(String[]) : html의 submit에서 select나 checkbox처럼
 여러개인 경우 배열로 받아준다.
 </pre>
