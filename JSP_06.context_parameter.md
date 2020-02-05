@@ -27,4 +27,5 @@ web.xml에 기술하여 실행할 수 있다.
 <pre>
 servlet클래스 위에 @WebServlet 어노테이션을 선언한다.
 그 안에 urlPatterns={"URLmapping"},
+initParam={name="id",value="longlong"}
 </pre>
