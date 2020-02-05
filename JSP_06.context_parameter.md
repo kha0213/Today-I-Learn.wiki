@@ -8,6 +8,7 @@ web.xml에 기술하여 실행할 수 있다.
 &lt;servlet&gt;
    &lt;servlet-name&gt;임시이름&lt;/servlet-name&gt;
    &lt;servlet-class&gt;(servlet경로)&lt;/servlet-class&gt;
+   &lt;jsp-file&gt;filename.jsp&lt;/jsp-file&gt; //이것도가능
    //여기에 넣고싶은 parameter넣는다.
    &lt;init-param&gt;
         &lt;param-name&gt;id&lt;/param-name&gt;
