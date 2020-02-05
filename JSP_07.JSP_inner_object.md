@@ -26,8 +26,12 @@ ex) (String)application.getAttribute("name")
 </pre>
 ### 4.out
 <pre>
+여러가지가 있지만 대부분 
+out.println() 만 쓴다.
 </pre>
 ### 5.exception
 <pre>
-지시어로 
+지시어로 &lt;%@ page errorPage="er.jsp" %&gt;로 해줘야
+혹시 모를 에러에 저 페이지로 넘어간다.
+er.jsp에는 &lt;%@ page isErrorPage=true %&gt;가 있어야한다.
 </pre>
