@@ -53,3 +53,8 @@ charset=utf-8" pageEncoding="utf-8" %&gt;
 3)taglib: 외부 라이브러리 태그 설정
 &lt;%@ taglib url="http://..." prefix="c" %&gt;
 </pre>
+### 5.액션태그
+<pre>
+&lt;jsp:action&gt; &lt;/jsp:action&gt; : 표준 액션태그
+&lt;c:set&gt; &lt;/c:set&gt; :커스텀 액션태그
+</pre>
