@@ -29,3 +29,14 @@ servlet클래스 위에 @WebServlet 어노테이션을 선언한다.
 그 안에 urlPatterns={"URLmapping"},
 initParam={name="id",value="longlong"}
 </pre>
+
+## 3.web.xml에 공유 데이터 기입
+[web.xml 참조사이트](https://galid1.tistory.com/490?category=760535)
+<pre>
+프로젝트 전체에 있어서 공유하고 싶은 데이터가 있으면 web.xml에 입력한다.
+(오라클 id,pw등 전체에 쓰일 일이 있을때)
+   &lt;context-param&gt;
+      &lt;param-name&gt;id&lt;/param-name&gt;
+      &lt;param-value&gt;longlong&lt;/param-value&gt;
+   &lt;/context-param&gt;
+</pre>
