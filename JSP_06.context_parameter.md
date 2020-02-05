@@ -1,6 +1,24 @@
 200205 JSP_06
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
-## 1.servlet 생성 시 기본 method
+## 1.servlet 초기화 파라미터 web.xml에 기술
 <pre>
-s
+servlet가 실행될 때 초기화값으로 지정하고 싶은값이 있을 때
+web.xml에 기술하여 실행할 수 있다.
+&lt;servlet&gt;
+   &lt;servlet-name&gt;임시이름&lt;/servlet-name&gt;
+   &lt;servlet-class&gt;(servlet경로)&lt;/servlet-class&gt;
+   //여기에 넣고싶은 parameter넣는다.
+   &lt;init-param&gt;
+        &lt;param-name&gt;id&lt;/param-name&gt;
+        &lt;param-value&gt;younglong&lt;/param-value&gt;
+        &lt;param-name&gt;pw&lt;/param-name&gt;
+        &lt;param-value&gt;long1234&lt;/param-value&gt;
+   &lt;/init-param&gt;
+&lt;/servlet&gt;
+
+&lt;servlet-mapping&gt;
+   &lt;servlet-name&gt;임시이름&lt;/servlet-name&gt; //위에 임시이름과 같아야함
+   &lt;url-pattern&gt;url-mapping이름&lt;/url-pattern&gt;
+&lt;/servlet-mapping&gt;
+</pre>
