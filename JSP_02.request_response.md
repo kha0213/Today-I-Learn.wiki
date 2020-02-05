@@ -18,6 +18,7 @@ response란? 웹브라우저의 요청에 응답하는것을 말함
 .getParameterNames() : 모든 파라미터 이름을 구함.
 .getParameterValues(String[]) : html의 submit에서 select나 checkbox처럼
 여러개인 경우 배열로 받아준다.
+.getServerPort(): 포트번호를 얻습니다.
 </pre>
 ## 3.response method
 <pre>
