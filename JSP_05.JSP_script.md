@@ -62,7 +62,8 @@ charset=utf-8" pageEncoding="utf-8" %&gt;
 <pre>
 ※액션 태그는 XML 문법을 따르므로 단독 태그일 경우에는 반드시 ‘/>’로 끝나도록 만들어야 한다.
 (1)forward : 현재의 페이지에서 다른 특정페이지로 전환할 때 사용. 단 URL은 변하지 않는다. 
-             URL과 페이지 내용이 상이하다. request객체는 그대로.
+             URL과 페이지 내용이 상이하다. request객체는 그대로 있는다.
+            (단 sendRedirect객체는 request객체를 새로생성)
 (2)include : 현재 페이지에 다른 페이지를 삽입할 때 사용 <%@ include file=”copyright.html”>과 유사. 
              중복 영역을 처리하는데 사용된다.
 (3)param : forward 및 include 태그에 데이터 전달을 목적으로 사용되는 태그. 이름과 값으로 구성
