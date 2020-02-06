@@ -56,5 +56,5 @@ charset=utf-8" pageEncoding="utf-8" %&gt;
 ### 5.액션태그
 <pre>
 &lt;jsp:action&gt; &lt;/jsp:action&gt; : 표준 액션태그
-&lt;c:set&gt; &lt;/c:set&gt; :커스텀 액션태그
+&lt;c:set&gt; &lt;/c:set&gt; :커스텀 액션태그 (별도의 라이브러리 설치필요)
 </pre>
