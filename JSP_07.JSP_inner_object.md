@@ -21,7 +21,7 @@ context-param값을 가져올때는 application객체로부터
 --application객체의 것은 웹 어플리케이션의 모든 파일에서
 가져 올 수 있다.
 .setAttribute("name","value") : 값 설정
-.getAttribute("name") : 값 가져옴(가져올 때는 무조건 String으로)
+.getAttribute("name") : 값 가져옴(가져올 때는 무조건 String으로 형변환)
 ex) (String)application.getAttribute("name")
 String appPath = application.getContextPath(); //contextPath와 같다
 String absolutePath = application.getRealPath("."); //현 프로젝트의 절대경로
