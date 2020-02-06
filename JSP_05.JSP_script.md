@@ -67,5 +67,5 @@ charset=utf-8" pageEncoding="utf-8" %&gt;
 (2)include : 현재 페이지에 다른 페이지를 삽입할 때 사용 <%@ include file=”copyright.html”>과 유사. 
              중복 영역을 처리하는데 사용된다.
 (3)param : forward 및 include 태그에 데이터 전달을 목적으로 사용되는 태그. 이름과 값으로 구성
-
+           forward와 include에 param값을 넣을 때 이용 태그 안에 jsp:param을 입력
 </pre>
