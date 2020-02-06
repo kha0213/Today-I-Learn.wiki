@@ -23,6 +23,8 @@ context-param값을 가져올때는 application객체로부터
 .setAttribute("name","value") : 값 설정
 .getAttribute("name") : 값 가져옴(가져올 때는 무조건 String으로)
 ex) (String)application.getAttribute("name")
+String appPath = application.getContextPath(); //contextPath와 같다
+String absolutePath = application.getRealPath("."); //현 프로젝트의 절대경로
 </pre>
 ### 4.out
 <pre>
