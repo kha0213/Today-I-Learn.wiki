@@ -9,7 +9,24 @@
 (4)하나의 웹 브라우저에 하나의 세션을 생성한다.(java 내장객체이다.)
 (5)쿠키는 txt파일이라 보안아 안좋고 세션은 보안에 앞서고 저장 데이터에 한계가 없다.
 </pre>
-## 2.session method
+## 2.session기본 사용법
+<pre>
+1.jsp에서
+session.setAttribute("sessionName", "sessionValue");
+session.setAttribute("myNum", 123); // 이런 식으로 속성추가한다.
+데이터를 가져올때 명시적 형변환이 필요하다.
+(String)session.getAttribute("sessionName");
+Enumeration<String> sAttNames = session.getAttributeNames();
+//lterator 처럼 쓴다.
+while(sAttNames.hasMoreElements()){
+		String sname = sAttNames.nextElement();   //세션(속성)이름
+		String svalue = session.getAttribute(sname).toString();//세션(속성)값
+		out.println(sname+"(세션이름) : "+svalue +"(세션값)<br>");
+		cnt++;
+	}
+2.servlet에서
+</pre>
+## 3.session method
 <pre>
 (1)setAttribute() : 세션에 데이터를 저장 ★
 (2)getAttribute() : 세션에서 데이터를 얻는다. ★
