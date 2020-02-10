@@ -12,10 +12,11 @@
 ### 2-1. jsp:useBean
 <pre> 
 &lt;jsp:useBean id="빈이름" class="자바빈 클래스 이름" scope="범위" /&gt;
-page : pageContext 기본 객체
-request : request 기본 객체
-session : session 기본 객체
-application : application 기본 객체
+scope의 종류
+(1)page : 생성된 페이지 내에서만 사용 가능
+(2)request : 요청된 페이지 내에서만 사용 가능
+(3)session : 웹브라우저의 생명주기와 동일하게 사용 가능
+(4)application : 웹 어플리케이션 생명주기와 동일하게 사용 가능
 </pre>
 
 ### 2-2. jsp:setProperty
