@@ -36,5 +36,5 @@ out.println() 만 쓴다.
 지시어로 &lt;%@ page errorPage="er.jsp" %&gt;로 해줘야
 혹시 모를 에러에 저 페이지로 넘어간다.
 er.jsp에는 &lt;%@ page isErrorPage=true %&gt;가 있어야한다.
- &lt;% response.setStatus(200); %&gt; //크롬뺀 브라우저는 이것도 있어야한다.
+ &lt;% response.setStatus(200); %&gt; //크롬을 제외한 다른 브라우저는 이것도 있어야한다.
 </pre>
