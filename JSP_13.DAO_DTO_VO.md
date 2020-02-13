@@ -2,6 +2,7 @@
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 [참조페이지](https://lemontia.tistory.com/591)
+[connection pool 설명](https://www.holaxprogramming.com/2013/01/10/devops-how-to-manage-dbcp/)
 ## 1. DTO 뜻
 <pre>
 DTO(Data Transfer Object)는 VO(Value Object)로 바꿔 말할 수 있는데 
@@ -25,4 +26,8 @@ VO는 값 오브젝트로써 값을 위해 쓰입니다. 자바는 값 타입을
 만들어서 사용하는데, 불변이라는 것은 readOnly 특징을 가집니다.
 이러한 클래스는 중간에 값을 바꿀 수 없고 새로 만들어야 한다는 특징이 있습니다..
 예를들어 Color클래스를 보면 Red를 표현하기 위해 Color.RED 등을 사용하며 getter기능만이 존재합니다.
+</pre>
+
+## 4. Connection Pool 뜻
+<pre>
 </pre>
