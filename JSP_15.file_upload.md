@@ -2,6 +2,7 @@
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 [cos.jar 다운로드장소](http://servlets.com/cos/)<br>
+[multipartrequest 객체 생성자와 메소드](https://zewtion.tistory.com/287)<br>
 ## 1. con.jar 설치
 <pre>
 파일 업로드를 하기 위해 이용할 객체가 cos.jar이 있다. 위의 다운로드 장소에서 다운받고
