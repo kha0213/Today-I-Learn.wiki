@@ -19,7 +19,7 @@ DBMS에 따라 DB를 다루는 방식이 다르다면, 사용자는 알아야 �
 (2) jar 파일 lib폴더에 붙여넣고
 (3) eclipse build path에서 Add jar하자
 </pre>
-3. JDBC 객체
+## 3. JDBC 객체
 <pre>
 (1)Connection 객체 : 접속 & 해제 & 트랜잭션 담당
 (2)Statement 객체 : java에서 oracle에 명령어를 전달하는 객체 (오라클 문법을 String 변수로 받는다)
