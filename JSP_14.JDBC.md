@@ -12,7 +12,7 @@ DBMS에 따라 DB를 다루는 방식이 다르다면, 사용자는 알아야 �
 사용자는 특정 DBMS를 사용하기 위해, 각 벤더에서 개발해놓은 드라이버를 설치하면 됩니다.
 그리고 DB에 접근하기 위한 인터페이스는 JDBC에서 제공하는 API를 사용하면 됩니다.
 </pre>
-2. JDBC연결 방법
+## 2. JDBC연결 방법
 [JDBC연결방법](https://sas-study.tistory.com/116)
 <pre>
 (1) 오라클에서 제공하는 *.jar 파일 필요 (ex. ojdbc6.jar)
