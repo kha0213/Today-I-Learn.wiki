@@ -15,16 +15,15 @@ enctype="multipart/form-data"를 해준다.
 그다음 input type="file" 하면 된다. (submit시 파일전송됨)
 </pre>
 
-## 3. MultipartRequest 객체
+## 3. MultipartRequest 객체 생성자
 <pre>
-MultipartRequest
-MultipartRequest(
-HttpServletRequest request,		// MultipartRequest : request로 넘어온 데이터와 
-MultipartRequest하고 연결해야 한다.
-String saveDirectory,			// 저장시킬 폴더의 위치 
-int maxPostsize,				// 한 번에 올릴 수 있는 파일의 용량 (Byte단위)
-String encoding,				// 파일 업로드의 타입
-FileNamePolicy policy 			// 이름 중복 정책 - Default를 사용
+MultipartRequest 생성자
+MultipartRequest(HttpServletRequest request,	// MultipartRequest : request로 넘어온 데이터와 
+                                                   MultipartRequest하고 연결해야 한다.
+String saveDirectory,	// 저장시킬 폴더의 위치 
+int maxPostsize,	// 한 번에 올릴 수 있는 파일의 용량 (Byte단위)
+String encoding,	// 파일 업로드의 타입("utf-8쓰자"
+FileNamePolicy policy 	// 이름 중복 정책 - Default를 사용
 )
 메서드
 <input type="text"/>
