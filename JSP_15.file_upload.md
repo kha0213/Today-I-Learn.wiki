@@ -23,7 +23,7 @@ MultipartRequest(HttpServletRequest request,	// MultipartRequest : request로 �
 String saveDirectory,	// 저장시킬 폴더의 위치 
 int maxPostsize,	// 한 번에 올릴 수 있는 파일의 용량 (Byte단위)
 String encoding,	// 파일 업로드의 타입("utf-8쓰자"
-FileNamePolicy policy 	// 이름 중복 정책 - Default를 사용
+FileNamePolicy policy 	// 이름 중복 정책 - new DefaultFileRenamePolicy()
 )
 메서드
 <input type="text"/>
