@@ -1,4 +1,4 @@
-200130 AndroidStudio_01
+200130 Android_01
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ## 0. 인강으로 공부 중
