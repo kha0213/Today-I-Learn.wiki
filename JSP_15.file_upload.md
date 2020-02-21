@@ -25,15 +25,20 @@ int maxPostsize,	// 한 번에 올릴 수 있는 파일의 용량 (Byte단위)
 String encoding,	// 파일 업로드의 타입("utf-8쓰자"
 FileNamePolicy policy 	// 이름 중복 정책 - new DefaultFileRenamePolicy()
 )
-메서드
-<input type="text"/>
-getParameterNames() : file이 아닌 일반 데이터들의 파라미터 이름들을 Enumeration으로 가져온다.
-getParameterValues() : 폼에서 전송된 파라미터 값들을 배열로 가져온다.
-getParameter() : request에 들어 있던 파라미터값을(1개) 가져온다.
-<input type="file"/>
-getFileNames() : 파일을 여러개 업로드 할 경우 타입이 file이었던 파라미터 이름들을 Enumeration타입으로 가져온다.
-getFilesystemNames() : 서버에 올라온 이름(중복 처리가 된 이름)
-getOriginFIleName() : 클라이언트가 업로드 할 당시 사용했던 원본 이름 (중복 처리 전)
-getContentType() : 업로드 된 파일의 컨텐트 타입을 얻을 때 사용
-getFile() : 서버에 업로드 된 파일 객체 자체를 반환하는 메서드
 </pre>
+메서드 <br>
+<input type="text"/> <br>
+getParameterNames() : file이 아닌 일반 데이터들의 파라미터 이름들을 Enumeration으로 가져온다. <br>
+getParameterValues() : 폼에서 전송된 파라미터 값들을 배열로 가져온다. <br>
+getParameter() : request에 들어 있던 파라미터값을(1개) 가져온다. <br>
+<input type="file"/> <br>
+getFileNames() : 파일을 여러개 업로드 할 경우 타입이 file이었던 파라미터 이름들을 Enumeration타입으로 가져온다. <br>
+getFilesystemNames() : 서버에 올라온 이름(중복 처리가 된 이름) <br>
+getOriginFIleName() : 클라이언트가 업로드 할 당시 사용했던 원본 이름 (중복 처리 전) <br>
+getContentType() : 업로드 된 파일의 컨텐트 타입을 얻을 때 사용 <br>
+getFile() : 서버에 업로드 된 파일 객체 자체를 반환하는 메서드 <br>
+
+
+## 4.주의사항
+MultipartRequest 객체를 사용하면 request 내장객체의 기능중 이용못하는 기능이 있다 <br>
+대표적으로 getParameterName() <br>
