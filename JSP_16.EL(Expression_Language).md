@@ -43,10 +43,11 @@ not empty : 값이 NULL 일 경우 false를 반환함
 </pre>
 ## 4.EL의 내장객체 사용
 <pre>
-(1)pageScope: page객체를 참조하는 객체
+(1)pageScope: page객체를 참조하는 객체 ex) ${pageScope.name} page객체의 getAttribute("name")을 가져옴
 (2)requestScope: request객체를 참조하는 객체
 (3)sessionScope: session객체를 참조하는 객체
 (4)applicationScope: application객체를 참조하는 객체
+!!! 모든 Scope객체이름은 생략 가능하다. ${name} 가능
 
 (5)param: 요청 파라미터를 참조하는 객체
 ex) 이전페이지에서 form태그의 name으로 넘어온 값을
