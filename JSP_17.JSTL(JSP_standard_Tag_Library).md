@@ -43,6 +43,12 @@ JSP의 경우 HTML 태그와 같이 사용되어 전체적인 코드의 가독�
 ## 4. fmt
 1. 인코딩 관련 태그 <fmt:requestEncoding> 
 2. 숫자 출력 관련 태그 <fmt:formatNumber>
-3.
+3. 날짜 출력 관련 태그 <fmt:formatDate>
+3-1 value : 날짜값을 지정 <br>
+3-2 type : date,time,both(둘다) 가 있다. <br>
+3-3 dateStyle : short, medium, long, full 4가지가 있다. type이 date이나 both가능 <br>
+3-4 timeStyle : short, medium, long, full 4가지가 있다. type이 time이나 both가능 <br>
+3-5 pattern : 패턴을 만들 수 있다. yy년 MM월 dd일 E요일 HH시 mm분 ss초 SS(a) a:오전 <br>
+ 
 4.
 
