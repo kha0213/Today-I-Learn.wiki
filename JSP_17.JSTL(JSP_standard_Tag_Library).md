@@ -31,4 +31,18 @@ JSP의 경우 HTML 태그와 같이 사용되어 전체적인 코드의 가독�
 * <%@ taglib prefix="fmt" uri="http://java.sun.com/jsp/jstl/fmt" %>
 * <%@ taglib prefix="fn" uri="http://java.sun.com/jsp/jstl/functions" %>
 
-## 2. JSTL
+## 3. core
+1. 출력 태그 <c:out>
+2. 변수 설정 태그 <c:set>
+3. 변수를 제거하는 태그 <c:remove>
+4. 예외 처리 태그 <c:catch>
+5. 제어문(if)태그 <c:if>
+6. 제어문 태그 : <c:choose>
+7. 반복문(for) 태그 : <c:forEach>
+
+## 4. fmt
+1. 인코딩 관련 태그 <fmt:requestEncoding> 
+2. 숫자 출력 관련 태그 <fmt:formatNumber>
+3.
+4.
+
