@@ -40,7 +40,7 @@ JSP의 경우 HTML 태그와 같이 사용되어 전체적인 코드의 가독�
 5. 제어문(if)태그 <c:if>
 6. 제어문 태그 : <c:choose>
 7. 반복문(for) 태그 : <c:forEach>
-
+[forEach설명](https://web-inf.tistory.com/14)<br>
 ## 4. fmt
 [fmt관련 설명](https://www.tutorialspoint.com/jsp/jstl_format_formatdate_tag.htm)
 1. 인코딩 관련 태그 <fmt:requestEncoding> 
