@@ -11,6 +11,7 @@ ex)jQuery('#tuto').attr('href','http://google.com').attr('target','_blank').css(
 
 ## 2. 탐색(traversing)
 [https://api.jquery.com/category/traversing/](https://api.jquery.com/category/traversing/)<br>
+[도움되는 사이트](http://www.g9com.com/go-mh1004.html)<br>
 chain의 대상을 바꿔서 chain을 계속 연결할 수 있다.<br>
 대표적으로 <b>find()</b>와 <b>end()</b>가 있다.<br>
 ex)
