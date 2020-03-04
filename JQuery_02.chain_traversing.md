@@ -12,7 +12,7 @@ ex)jQuery('#tuto').attr('href','http://google.com').attr('target','_blank').css(
 ## 2. 탐색(traversing)
 [https://api.jquery.com/category/traversing/](https://api.jquery.com/category/traversing/)<br>
 chain의 대상을 바꿔서 chain을 계속 연결할 수 있다.<br>
-<b>find()</b>와 <b>end()</b>가 있다.<br>
+대표적으로 <b>find()</b>와 <b>end()</b>가 있다.<br>
 ex)
 <pre>$('ul').find('.foo').css('color','blue').end().css('color','white');</pre>
 처음 ul을 선택하고 class가 foo를 선택해 css를 바꾸고 end면 find한게 끝나서 다시 ul이 된다.<br>
