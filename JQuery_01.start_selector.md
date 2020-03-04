@@ -57,4 +57,10 @@ ex) $('#list li:eq(2)') : id가 list인 것의 li자식중 3번째 엘리먼트(
 4. [target^="Hb"] : 속성의 값으로 Hb가 <b>처음</b> 등장하는 엘리먼트를 찾아내는 선택자<br>
 5. [target$="H"] : 속성의 값으로 Hb가 <b>마지막으로</b> 등장하는 엘리먼트를 찾아내는 선택자<br>
 6. [target] : target 속성이 존재하는 엘리먼트를 찾아내는 선택자 <br>
-7. [target][id] : 속성들이 존재하는 엘리먼트를 찾아내는 선택자<br>
+7. [target][id] : target속성과 id속성 둘다 존재하는 엘리먼트를 찾아내는 선택자<br>
+
+## 5. form 선택자
+1. [type="text"]  : 타입이 text인 폼 엘리먼트 선택자 <br>
+2. [type="text"]:disable : 아래와 같다 <br>
+3. [type="text"]:enable : disabled속성값이 enable인 엘리먼트를 찾는 선택자<br>
+4. input:checked : 체크가 된 엘리먼트를 찾아내는 선택자<br>
