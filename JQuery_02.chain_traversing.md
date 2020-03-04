@@ -10,6 +10,7 @@ ex)jQuery('#tuto').attr('href','http://google.com').attr('target','_blank').css(
 이런식으로 메소드를 연속적으로 사용할 수 있다.<br>
 
 ## 2. 탐색(traversing)
+[https://api.jquery.com/category/traversing/](https://api.jquery.com/category/traversing/)<br>
 chain의 대상을 바꿔서 chain을 계속 연결할 수 있다.<br>
 <b>find()</b>와 <b>end()</b>가 있다.<br>
 ex)
