@@ -13,7 +13,7 @@ Bean은 우리가 컨테이너에 공급하는 설정 메타 데이터(XML파일
 <pre>
 (1) 기본 bean 사용법
 &lt;bean id="..." class="..." &gt;&lt;/bean&gt;  -- bean 객체 생성
-scope : 기본적으로 singleton, 설정하면 여러 객체를 만들게 할 수 있다.
+scope : 기본적으로 singleton객체이고, scope로 변경할 수 있다.
 name, value, ref 값 가능 c: p:
 </pre>
 
