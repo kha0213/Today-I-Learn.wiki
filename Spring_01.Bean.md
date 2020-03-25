@@ -3,10 +3,33 @@
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 [Spring bean설명](https://gmlwjd9405.github.io/2018/11/10/spring-beans.html)<br>
 ## 1. Bean 객체란?
+
 Spring Bean은 애플리케이션의 객체이며 Spring IoC(Inversion of Control) 컨테이너에 의해 인스턴스화, 관리, 생성된다.<br>
 Bean은 우리가 컨테이너에 공급하는 설정 메타 데이터(XML파일)에 의해 생성된다.<br>
  (*컨테이너는 이 메타 데이터를 통해 Bean의 생성, Bean Life Cycle, Bean Dependency(종속성) 등을 알 수 있다.)<br>
 **!!! 해당 객체는 getBean()메서드를 통해 가져올 수 있다.**
 
 ## 2. XML based configuration file
+<pre>
+(1) 기본 bean 사용법
+&lt;bean id="..." class="..." &gt;&lt;/bean&gt;  -- bean 객체 생성
+scope : 기본적으로 singleton, 설정하면 여러 객체를 만들게 할 수 있다.
+name, value, ref 값 가능 c: p:
+</pre>
 
+## 3. bean 객체 생성 2가지 방법
+<pre>
+(1)java에서 매개변수 있는 생성자 함수를 만들지 않았을 경우
+xml의 bean 태그 안에 &lt;property name="..." value="..."/&gt;를 써준다.
+!!단 Value가 ArrayList라면
+&lt;property name="..."&gt;    
+    &lt;list&gt;
+         &lt;value&gt;값1&lt;/value&gt;
+         &lt;value&gt;값2&lt;/value&gt;
+    &lt;/list&gt;
+&lt;/property&gt;
+</pre>
+
+(2)java에서 매개변수 있는 생성자 함수를 만들었을 경우
+bean 태그 생성시 에러가 보인다. bean 태그 안에 constructor-arg 태그를 만들어
+name과 value를 설정한다. ref도 가능하다.
