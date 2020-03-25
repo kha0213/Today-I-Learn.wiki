@@ -10,6 +10,7 @@ Maven은 자바 프로젝트의 빌드(build)를 자동화 해주는 빌드 툴(
 
 ## 2.pom.xml
 pom.xml은 POM(Project Object Model)을 설정하는 부분으로 프로젝트 내 빌드 옵션을 설정하는 부분이다.<br>
+대표적으로 dependencies 태그로 그 안의 dependency모듈들을 불러올 수 있다.
 <pre>
 &lt;build&gt;
 메이븐의 기본 디렉터리 구조가 정의 되어 있다. 이정의 내용을 변경하여 메이븐의 기본 구조를 변경할 수 있다.
