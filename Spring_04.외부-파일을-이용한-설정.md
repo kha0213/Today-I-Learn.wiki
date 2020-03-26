@@ -13,8 +13,9 @@ Context -> ( ctx.getEnvironment() ) -> Environment -> ( env.getPropertySources()
 ** env.getProperty("")로 가져올 수 있다.
 
 ## 2. 프로퍼티 파일을 이용한 설정 (중요)
-xml
-&lt;context:property-placeholder location="파일1, 파일2" /&gt;
+xml파일 bean 태그 만들기 전 context체크하고
+&lt;context:property-placeholder location="파일1, 파일2..." /&gt; 쓴다.
+그 이후 bean태그를 만들고 property value에 ${property.key}를 쓴다. 
 
 ## 3. java @Configuration을 이용한 설정
 2. 프로퍼티 파일 이용한 설정 xml과 같은 역활을 하는 java파일을 만들 수 있다.
