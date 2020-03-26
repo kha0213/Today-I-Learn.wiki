@@ -12,9 +12,15 @@ Context -> ( ctx.getEnvironment() ) -> Environment -> ( env.getPropertySources()
 4. propertySources.addLast(new ResourcePropertySource("classpath:파일이름")); <br>// 컨테이너에 소스 추가 
 ** env.getProperty("")로 가져올 수 있다.
 
-## 2. 프로퍼티 파일을 이용한 설정
+## 2. 프로퍼티 파일을 이용한 설정 (중요)
 xml
 &lt;context:property-placeholder location="파일1, 파일2" /&gt;
+
+## 3. java @Configuration을 이용한 설정
+2. 프로퍼티 파일 이용한 설정 xml과 같은 역활을 하는 java파일을 만들 수 있다.
+1) 클래스 위에 @Configuration 설정
+2) public static PropertySourcesPlaceholderConfigurer aaa(){} 함수 설정
+
 
 
 
