@@ -5,10 +5,13 @@
 ## 1. Environment 객체를 이용
 Context -> ( ctx.getEnvironment() ) -> Environment -> ( env.getPropertySources() ) -> PropertySources
 <br>
-1. GenericXmlApplicationContext 객체 생성 //ctx로 칭한다
-2. ConfigurableEnvironment env = ctx.getEnvironment(); // Environment객체 가져옴
+1. GenericXmlApplicationContext 객체 생성 <br>//ctx로 칭한다
+2. ConfigurableEnvironment env = ctx.getEnvironment(); <br>// Environment객체 가져옴
 3. MutablePropertySources propertySources = env.getPropertySources(); <br>
   // Enviroment가 데이터를 갖고 있을 때 getPropertySources를 이용하여 properties소스를 다 가져온다.
-4. propertySources.addLast(new ResourcePropertySource("classpath:파일이름")); // 컨테이너에 소스 추가 
+4. propertySources.addLast(new ResourcePropertySource("classpath:파일이름")); <br>// 컨테이너에 소스 추가 
+** env.getProperty("")로 가져올 수 있다.
+
+
 
 
