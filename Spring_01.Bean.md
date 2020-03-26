@@ -41,3 +41,10 @@ xml의 bean 태그 안에 &lt;property name="..." value="..."/&gt;를 써준다.
 (2)java에서 매개변수 있는 생성자 함수를 만들었을 경우
 bean 태그 생성시 에러가 보인다. bean 태그 안에 constructor-arg 태그를 만들어
 name과 value를 설정한다. ref도 가능하다.
+
+## 4. bean 생명주기
+![생명주기 img](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile29.uf.tistory.com%2Fimage%2F22107F505693B43E29E7AD)
+(1)java단에 인터페이스를 implements를 받아 작성한다.
+EnvironmentAware : 먼저 환경이 설정될 때(가장 먼저 실행)<br>
+InitializingBean : 빈 객체(컨테이너)가 생성되기 직전 실행<br>
+DisposableBean : 빈 객체(컨테이너)가 소멸된 후 실행<br>
