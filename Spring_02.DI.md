@@ -9,8 +9,10 @@
 <pre>
 1. Contructor Injection (생성자를 통한 전달)
 <constructor-arg/> 속성값으로 ref, name, value, p:, c: 등을 가진다.
+
 2. Method(Setter) Injection (setter()을 통한 전달)
 java Class에 setter 메소드를 설정 한 다음 
+
 <property/>로 설정한다. 속성값으로 ref, name, value, p:, c: 등을 가진다.
 3. Field Injection (멤버 변수를 통한 전달)
 
