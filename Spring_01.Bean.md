@@ -9,9 +9,17 @@ Bean은 우리가 컨테이너에 공급하는 설정 메타 데이터(XML파일
  (*컨테이너는 이 메타 데이터를 통해 Bean의 생성, Bean Life Cycle, Bean Dependency(종속성) 등을 알 수 있다.)<br>
 **!!! 해당 객체는 getBean()메서드를 통해 가져올 수 있다.**
 
+## 2. Bean 주요 속성
+* 주요 속성
+* class(필수): 정규화된 자바 클래스 이름
+* id: bean의 고유 식별자(name도 비슷 name은 여러개 생성 가능하나 둘다 유일해야함)
+* scope: 객체의 범위 (sigleton, prototype)
+* constructor-arg: 생성 시 생성자에 전달할 인수
+* property: 생성 시 bean setter에 전달할 인수
+* init method와 destroy method
 ## 2. XML based configuration file
 <pre>
-(1) 기본 bean 사용법
+(1) 기본 bean 정의
 &lt;bean id="..." class="..." &gt;&lt;/bean&gt;  -- bean 객체 생성
 scope : 기본적으로 singleton객체이고, scope로 변경할 수 있다.
 name, value, ref 값 가능 c: p:
