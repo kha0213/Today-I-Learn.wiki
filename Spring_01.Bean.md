@@ -44,11 +44,12 @@ name과 value를 설정한다. ref도 가능하다.
 
 ## 4. bean 생명주기
 ![생명주기 img](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile29.uf.tistory.com%2Fimage%2F22107F505693B43E29E7AD)
-(1)java단에 인터페이스를 implements를 받아 작성한다.<br>
+(1) java단에 인터페이스를 implements를 받아 작성한다.<br>
 EnvironmentAware : 먼저 환경이 설정될 때(가장 먼저 실행)<br>
 InitializingBean : 빈 객체(컨테이너)가 생성되기 직전 실행<br>
 DisposableBean : 빈 객체(컨테이너)가 소멸된 후 실행<br>
-(2)@어노테이션을 이용
+<br>
+(2) @어노테이션을 이용
 자바 상단에 import javax.annotation.*;를 import하고<br>
 @PostConstruct 하고 public void init()메소드안에 초기화작업한다.<br>
 @PreDestroy 하고 public void destory()메소드 안에 마무리작업한다.<br>
