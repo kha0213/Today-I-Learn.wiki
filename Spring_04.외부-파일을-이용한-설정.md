@@ -28,6 +28,8 @@ xml파일 bean 태그 만들기 전 context체크하고
 같은 클래스의 bean이나 상황에 따라 데이터를 바꾸고 싶은 경우가 있다. <br>
 beans에 프로필을 설정하여 런타임 환경을 설정할 수 있다. <br>
 원하는 프로필은 환경설정 할 때 설정한다. ctx.getEnvironment().setActiveProfiles(프로필이름); <br>
+이러면 ctx.load 에 같은 id의 빈을 설정하여도 프로필이름이 다르면 바르게 인식한다. <br>
+
 
 
 
