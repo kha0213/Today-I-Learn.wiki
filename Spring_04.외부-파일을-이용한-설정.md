@@ -1,0 +1,14 @@
+200326 Spring_04
+=============
+#### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
+[외부파일을 이용한 설정](https://bkjeon1614.tistory.com/483)<br>
+## 1. Environment 객체를 이용
+Context -> ( ctx.getEnvironment() ) -> Environment -> ( env.getPropertySources() ) -> PropertySources
+<br>
+1. GenericXmlApplicationContext 객체 생성 //ctx로 칭한다
+2. ConfigurableEnvironment env = ctx.getEnvironment(); // Environment객체 가져옴
+3. MutablePropertySources propertySources = env.getPropertySources(); <br>
+  // Enviroment가 데이터를 갖고 있을 때 getPropertySources를 이용하여 properties소스를 다 가져온다.
+4. propertySources.addLast(new ResourcePropertySource("classpath:파일이름")); // 컨테이너에 소스 추가 
+
+
