@@ -22,6 +22,11 @@ xml파일 bean 태그 만들기 전 context체크하고
 1) 클래스 위에 @Configuration 설정
 2) public static PropertySourcesPlaceholderConfigurer aaa(){} 함수 설정
 
+[Spring profile설명](https://jdm.kr/blog/81)<br>
+## 4. beans (profile)
+같은 클래스의 bean이나 상황에 따라 데이터를 바꾸고 싶은 경우가 있다.
+
+
 
 
 
