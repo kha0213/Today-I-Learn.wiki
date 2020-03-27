@@ -29,3 +29,7 @@ pom.xml 파일 내부에서 사용할 속성을 정의한다. 주로 버전 정�
 특정 항목 혹은 특정 속성에 따라 빌드를 다르게 수행할 수 있다. 주로 하나의 pom.xml 파일로 개발, 
 테스트, 운영환경에서 모두 실행 가능하도록 할 때 유용하게 사용한다.
 </pre>
+
+## 3. dependency 추가 (라이브러리 추가)
+1. 오른쪽 클릭 Maven -> Add Dependency 클릭 <br>
+groupId, artifactId version 등을 추가하자 <br>
