@@ -16,4 +16,17 @@ AOP란? Aspect Oriented Programming 의 약자이다 불린다.
 6. Proxy : Advice가 적용되었을 때 만들어지는 객체
 7. Weaving : Advice와 target이 결합되어서 프록시 객체를 만드는 과정(advice를 핵심기능에 적용하는 행위)
 
-## 3.AOP구현
+## 3.AOP설정하기
+1. pom.xml에 dependency추가 
+<pre>
+&lt;org.aspectj-version&gt;1.7.3&lt;/org.aspectj-version&gt;
+&lt;dependency&gt;
+	&lt;groupId&gt;org.aspectj&lt;/groupId&gt;
+	&lt;artifactId&gt;aspectjweaver&lt;/artifactId&gt;
+	&lt;version&gt;1.7.4&lt;/version&gt;
+&lt;/dependency&gt;
+</pre>
+2. 공통 기능 설정할 java Class 위에 @Aspect 어노테이션 설정
+ex) 
+@Aspect <br>
+public class LoggerAspect {} <br>
