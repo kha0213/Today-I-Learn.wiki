@@ -2,6 +2,7 @@
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 [스프링 AOP설명](https://engkimbs.tistory.com/746)<br>
+[AOP설명_더 좋다](https://addio3305.tistory.com/86)<br>
 ## 1. AOP뜻
 AOP란? Aspect Oriented Programming 의 약자이다 불린다.
 핵심기능과 공통기능으로 나뉘어서 모듈화 시키자.
