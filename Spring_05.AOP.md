@@ -1,0 +1,17 @@
+200328 Spring_05
+=============
+#### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
+[스프링 AOP설명](https://engkimbs.tistory.com/746)<br>
+## 1. AOP뜻
+AOP란? Aspect Oriented Programming 의 약자이다 불린다.
+핵심기능과 공통기능으로 나뉘어서 모듈화 시키자.
+
+## 2. AOP와 관련된 용어
+1. Aspect : 공통 기능. 예를 들어 로깅이나 보안, 트랜잭션과 같은 기능 자체에 대한 용어
+2. Advice : 실제로 공통 기능을  구현한 것.
+3. Join Point : 공통 기능을 적용할 수 있는 대상(핵심기능).
+4. PointCuts : Join Point의 부분으로 실제 Advice를 적용해야 되는 부분
+5. Proxy : Advice가 적용되었을 때 만들어지는 객체
+6. Weaving : Advice와 target이 결합되어서 프록시 객체를 만드는 과정(advice를 핵심기능에 적용하는 행위)
+
+## 3.AOP구현
