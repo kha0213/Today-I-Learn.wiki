@@ -26,7 +26,7 @@ AOP란? Aspect Oriented Programming 의 약자이다 불린다.
 	&lt;version&gt;1.7.4&lt;/version&gt;
 &lt;/dependency&gt;
 </pre>
-2. 공통 기능 설정할 java Class 위에 @Aspect 어노테이션 설정
-ex) 
+2. 공통 기능 설정할 java Class 위에 @Aspect 어노테이션 설정 <br>
+ex) <br>
 @Aspect <br>
 public class LoggerAspect {} <br>
