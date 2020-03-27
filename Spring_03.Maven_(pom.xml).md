@@ -33,3 +33,4 @@ pom.xml 파일 내부에서 사용할 속성을 정의한다. 주로 버전 정�
 ## 3. dependency 추가 (라이브러리 추가)
 1. 오른쪽 클릭 Maven -> Add Dependency 클릭 <br>
 groupId, artifactId version 등을 추가하자 <br>
+2. pom.xml에 &lt;dependency&gt;에 추가 하면 된다
