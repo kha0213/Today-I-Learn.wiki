@@ -50,4 +50,19 @@ public String join2(String name, String id, Model model) {
 	}
 }
 </pre>
-### (4). @ModelAttribute : 모든 요청경로에 공통으로 필요한 model attribute가 있을 경우 사용
+### (4). ★ @ModelAttribute : 모든 요청경로에 공통으로 필요한 model attribute가 있을 경우 사용
+@ModelAttribute로 한 번에 받을 수 있다.
+<pre>
+@RequestMapping("join4")
+public String join4(@ModelAttribute("member") Member_dto member_dto) {
+		return "member/result4";
+	} 
+</pre>
+### (5). ★ dto의 변수이름과 input name이 같을 때
+<pre>
+@RequestMapping("join5")
+	public String join5(Member_dto member_dto, Model model) {
+		model.addAttribute("member", member_dto);
+		return "member/result4";
+	}
+</pre>
