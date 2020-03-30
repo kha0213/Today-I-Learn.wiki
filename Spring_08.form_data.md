@@ -37,5 +37,17 @@ public String join2(@RequestParam("name") String name,
 	}
 }
 </pre>
-### (3). 데이터(커맨드) 객체를 이용하여 데이터가 많을 경우 간단하게 사용할 수 있다
+### (3). 2번에서 param 이름과 변수 이름이 같을 경우 바로 써도 된다.
+<pre>
+2번과 같은데 @RequestParam("") 생략 가능
+ex)
+public class MController{
+@RequestMapping(value="join3")
+public String join2(String name, String id, Model model) {
+	model.addAttribute("name", name);
+	model.addAttribute("id", id);
+	return "member/result1";
+	}
+}
+</pre>
 ### (4). @ModelAttribute : 모든 요청경로에 공통으로 필요한 model attribute가 있을 경우 사용
