@@ -4,7 +4,7 @@
 ## 1. form_data 받기 전 준비
 
 
-## 2. 받는 방법 4가지
+## 2. 받는 방법 6가지
 
 ### (1). HttpServletRequest 클래스를 이용해서 form 데이터를 전송받는다
 Controller를 만들고 받는 변수 안에 HttpServletRequest 객체를 넣어 JSP와 동일하게 받는다
@@ -65,4 +65,12 @@ public String join4(@ModelAttribute("member") Member_dto member_dto) {
 		model.addAttribute("member", member_dto);
 		return "member/result4";
 	}
+</pre>
+### (6). ★★★★(최종) dto의 Class이름으로 자동 model.addAttribute
+<pre>
+@RequestMapping("join6")
+public String join6(Member_dto member) {
+	//model.addAttribute("member_dto", member); --이렇게 자동으로 들어감
+	return "member/result6";
+}
 </pre>
