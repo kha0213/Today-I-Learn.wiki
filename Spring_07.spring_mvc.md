@@ -1,6 +1,8 @@
 200330 Spring_07
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
+## 0. mvc 패턴이란?
+![mvc이미지](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=http%3A%2F%2Fcfile9.uf.tistory.com%2Fimage%2F2579684F565BF9D02A3942)
 ## 1. model_view_controller 
 model(JavaBean):
 view(Jsp):
