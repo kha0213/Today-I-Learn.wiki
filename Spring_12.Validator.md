@@ -2,6 +2,7 @@
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 [Validator 설명](https://engkimbs.tistory.com/728)<br>
+[Validator 설명2](https://lazymankook.tistory.com/86)<br>
 ## 1. Validator
 java단에 Validator를 implement받는다.
 supports와 validate를 override 해서 사용한다.
