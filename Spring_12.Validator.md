@@ -6,7 +6,8 @@ java단에 Validator를 implement받는다.
 supports와 validate를 override 해서 사용한다.
 <pre>
 boolean supports(Class claszz) 메서드
-어떤 타입의 객체를 검증할 때 이 객체의 클래스가 이 Validator가 검증할 수 있는 클래스인 지를 판단하는 매서드
+어떤 타입의 객체를 검증할 때 이 객체의 클래스가 
+이 Validator가 검증할 수 있는 클래스인 지를 판단하는 매서드
 </pre>
 <pre>
 void validate(Object target, Errors error)
