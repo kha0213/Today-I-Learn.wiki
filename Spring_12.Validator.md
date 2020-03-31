@@ -5,26 +5,33 @@
 java단에 Validator를 implement받는다.
 <pre>
 @Override
-	public boolean supports(Class<?> clazz) {
-		return Student.class.isAssignableFrom(clazz); //검증할 객체를 명시
+public boolean supports(Class<?> clazz) {
+	return Student.class.isAssignableFrom(clazz); //검증할 객체를 명시
+}
+@Override 
+public void validate(Object target, Errors errors) {//검증하는 메소드
+	String name = ((Student)target).getName();
+	int id = ((Student)target).getId();
+	if(name == null || name.trim().isEmpty()) {
+		System.out.println("name이 비어서 검증 못 함");
+		errors.rejectValue("name", "no");
 	}
-
-	@Override //validator.validate(student,errors)
-	public void validate(Object target, Errors errors) {//검증하는 메소드
-		String name = ((Student)target).getName();
-		int id = ((Student)target).getId();
-		if(name == null || name.trim().isEmpty()) {
-			System.out.println("name이 비어서 검증 못 함");
-			errors.rejectValue("name", "no");
-		}
-		if(id<=0) {
-			System.out.println("id가 자연수가 아니야");
-			errors.rejectValue("id", "no");
-		}
+	if(id<=0) {
+		System.out.println("id가 자연수가 아니야");
+		errors.rejectValue("id", "no");
 	}
+}
 </pre>
 
 ## 2. @Validated, @InitBinder 사용
 
 
 ## 3. 
+pom.xml에 dependency를 추가한다.
+<pre>
+<dependency>
+		<groupId>org.hibernate</groupId>
+		<artifactId>hibernate-validator</artifactId>
+		<version>4.2.0.Final</version>
+</dependency>      
+</pre>
