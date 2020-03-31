@@ -24,6 +24,12 @@ public void validate(Object target, Errors errors) {//검증하는 메소드
 }
 </pre>
 
+### 1-1 ValidationUtils.rejectIfEmptyOrWhitespace 사용
+특정 value값이 null이거나 ""인 것을 쉽게 확인하는 메소드이다 <br>
+<pre>
+ValidationUtils.rejectIfEmptyOrWhitespace(errors, "name", "no");
+</pre>
+
 ## 2. @Validated, @InitBinder 사용
 
 
