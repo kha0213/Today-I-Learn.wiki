@@ -24,7 +24,7 @@ java단에 Validator를 implement받는다.
 	}
 </pre>
 
-## 2. @Validated 사용
+## 2. @Validated, @InitBinder 사용
 
 
 ## 3. 
