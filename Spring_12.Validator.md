@@ -1,6 +1,7 @@
 200405 Spring_12
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
+[Validator 설명](https://engkimbs.tistory.com/728)<br>
 ## 1. Validator
 java단에 Validator를 implement받는다.
 supports와 validate를 override 해서 사용한다.
@@ -9,10 +10,12 @@ boolean supports(Class claszz) 메서드
 어떤 타입의 객체를 검증할 때 이 객체의 클래스가 
 이 Validator가 검증할 수 있는 클래스인 지를 판단하는 매서드
 </pre>
+===============
 <pre>
 void validate(Object target, Errors error)
 실제 검증 로직이 이루어지는 메서드, 구현할 때 ValidationUtils를 사용하여 편리하게 작성 가능
 </pre>
+===============
 <pre>
 @Override
 public boolean supports(Class<?> clazz) {
