@@ -10,12 +10,12 @@ boolean supports(Class claszz) 메서드
 어떤 타입의 객체를 검증할 때 이 객체의 클래스가 
 이 Validator가 검증할 수 있는 클래스인 지를 판단하는 매서드
 </pre>
-===============
+***
 <pre>
 void validate(Object target, Errors error)
 실제 검증 로직이 이루어지는 메서드, 구현할 때 ValidationUtils를 사용하여 편리하게 작성 가능
 </pre>
-===============
+***
 <pre>
 @Override
 public boolean supports(Class<?> clazz) {
@@ -60,3 +60,12 @@ pom.xml에 dependency를 추가한다.
 </dependency>      
 </pre>
 @InitBinder 는 위와 마찬가지로 밑에 추가해야한다. <br>
+***
+
+***
+
+***
+
+***
+
+***
