@@ -2,3 +2,24 @@
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ## 1. Validator
+java단에 Validator를 implement받는다.
+<pre>
+@Override
+	public boolean supports(Class<?> clazz) {
+		return Student.class.isAssignableFrom(clazz); //검증할 객체를 명시
+	}
+
+	@Override //validator.validate(student,errors)
+	public void validate(Object target, Errors errors) {//검증하는 메소드
+		String name = ((Student)target).getName();
+		int id = ((Student)target).getId();
+		if(name == null || name.trim().isEmpty()) {
+			System.out.println("name이 비어서 검증 못 함");
+			errors.rejectValue("name", "no");
+		}
+		if(id<=0) {
+			System.out.println("id가 자연수가 아니야");
+			errors.rejectValue("id", "no");
+		}
+	}
+</pre>
