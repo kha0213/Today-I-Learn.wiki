@@ -26,7 +26,7 @@ public void validate(Object target, Errors errors) {//검증하는 메소드
 ## 2. @Validated, @InitBinder 사용
 
 
-## 3. 
+## 3. @Valid 사용
 pom.xml에 dependency를 추가한다.
 <pre>
 <dependency>
@@ -35,3 +35,4 @@ pom.xml에 dependency를 추가한다.
 		<version>4.2.0.Final</version>
 </dependency>      
 </pre>
+@InitBinder 는 위와 마찬가지로 밑에 추가해야한다. <br>
