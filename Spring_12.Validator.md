@@ -18,7 +18,7 @@ void validate(Object target, Errors error)
 ***
 <pre>
 @Override
-public boolean supports(Class<?> clazz) {
+public boolean supports(Class&lt;?&gt; clazz) {
 	return Student.class.isAssignableFrom(clazz); //검증할 객체를 명시
 }
 @Override 
