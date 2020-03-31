@@ -54,19 +54,10 @@ ValidationUtils.rejectIfEmptyOrWhitespace(errors, "name", "no");
 ## 3. @Valid 사용
 pom.xml에 dependency를 추가한다.
 <pre>
-<dependency>
-		<groupId>org.hibernate</groupId>
-		<artifactId>hibernate-validator</artifactId>
-		<version>4.2.0.Final</version>
-</dependency>      
+&lt;dependency&gt;
+		&lt;groupId&gt;org.hibernate&lt;/groupId&gt;
+		&lt;artifactId>hibernate-validator&lt;/artifactId&gt;
+		&lt;version>4.2.0.Final&lt;/version&gt;
+&lt;/dependency&gt;     
 </pre>
 @InitBinder 는 위와 마찬가지로 밑에 추가해야한다. <br>
-***
-
-***
-
-***
-
-***
-
-***
