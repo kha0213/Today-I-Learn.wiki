@@ -3,6 +3,7 @@
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ## 1. Validator
 java단에 Validator를 implement받는다.
+supports와 validate를 override 해서 사용한다.
 <pre>
 @Override
 public boolean supports(Class<?> clazz) {
