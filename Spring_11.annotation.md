@@ -4,6 +4,7 @@
 ## 1. annotation이란?
 
 ## 2. annotation 종류
+<pre>
 @Controller - 클래스
 -컨트롤러 객체임을 명시
 @RequestMapping -클래스, 메소드
@@ -30,3 +31,4 @@
 -DAO 객체
 @Service - 클래스
 -서비스 객체
+</pre>
