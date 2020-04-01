@@ -20,7 +20,7 @@
 	&lt;property name="username" value="${db.username}"/&gt;
 	&lt;property name="password" value="${db.password}"/&gt;
 &lt;/bean&gt;
-&lt;bean name="jdbcTemplate" class="org.springframework.jdbc.core.JdbcTemplate"&gt;
+&lt;bean name="template" class="org.springframework.jdbc.core.JdbcTemplate"&gt;
 	&lt;property name="dataSource" ref="dataSource"/&gt;
 &lt;/bean&gt;
 </pre>
