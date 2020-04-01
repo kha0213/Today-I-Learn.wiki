@@ -22,3 +22,12 @@
 &lt;/beans:bean&gt;
 
 </pre>
+
+## 3. view단 form태그에 enctype="multipart/form-data" 삽입
+!! method는 post로 보내야한다.
+
+## 4. service 클래스에 어노테이션(@service)삽입
+<pre>
+중요!! servlet-context에 base-package 확인!! (뒤에 controller이나 service가 있으면 안된다.)
+ex) &lt;context:component-scan base-package="com.tj.ch15" /&gt;
+</pre>
