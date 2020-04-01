@@ -31,3 +31,17 @@
 중요!! servlet-context에 base-package 확인!! (뒤에 controller이나 service가 있으면 안된다.)
 ex) &lt;context:component-scan base-package="com.tj.ch15" /&gt;
 </pre>
+
+## 5. 원하는 controller의 class에 @Autowired추가
+<pre>
+@Controller
+public class FileController {
+	@Autowired
+	private FileUploadService upload; //이러면 FileUploadService 클래스가 자동으로 붙는다.
+	@RequestMapping(value="fileInput")
+	public String fileInput(...){
+		upload.execute(...);
+		return "fineInput";
+	}
+
+</pre>
