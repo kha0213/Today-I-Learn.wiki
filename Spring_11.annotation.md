@@ -1,6 +1,7 @@
 200403 Spring_11
 =============
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
+[annotation 종류](https://gmlwjd9405.github.io/2018/12/02/spring-annotation-types.html)<br>
 ## 1. annotation이란?
 
 ## 2. annotation 종류
