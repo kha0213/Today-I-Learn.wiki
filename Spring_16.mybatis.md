@@ -47,6 +47,12 @@ db.password=tiger
 	&lt;property name="password" value="${db.password}"/&gt;		
 &lt;/bean&gt;
 </pre>
-#### 2-5. 
-#### 2-6. 
-#### 2-7.
+#### 2-5. DTO 만들기
+사용할 dto만들자 여기선 dept와 emp dto를 만들었다.<br>
+** 꼭 getter , setter, 매개변수 없는 생성자 만들자
+
+#### 2-6. mybatis-config.xml만들기
+<!DOCTYPE configuration
+  PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-config.dtd">
+#### 2-7. mapper(emp.xml, dept.xml)만들기
