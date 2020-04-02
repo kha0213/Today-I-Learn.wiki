@@ -6,6 +6,11 @@
 
 ## 2. annotation 종류
 <pre>
+@Autowired - 생성자, 메소드, 변수
+- 객체 자동 주입 (단 같은 클래스 객체가 2개 이상이면 exception발생)
+@Qualifier("id") - Autowired 바로 밑에 생성
+- Autowired에 객체가 2개 이상일 때 id를 입력하여 대상을 명확하게 해준다.
+
 @Controller - 클래스
 -컨트롤러 객체임을 명시
 
