@@ -111,7 +111,23 @@ mapper에 namespace는 2-6 configuration에 만든 alias를 입력하면 된다.
 resultMap id는 뒤에 select resultMap에 쓰이기 위해 만든것<br>
 resultMap type은 alias하여 간단히 작성하였다.<br>
 
-#### 2-8. dao 인터페이스 만들고 dao만들기
+#### 2-8. root-context.xml에 SqlSessionFactoryBean, SqlSessionTemplate 빈생성
+root-context.xml<br>
+SqlSessionTemplate 빈을 이용하여 dao에서 사용할 것인데 그 객체가 SqlSessionFactoryBean을 의존한다.<br>
+그래서 SqlSessionFactoryBean 빈 만들고 SqlSessionTemplate 빈을 만들자!<br>
+<pre>
+&lt;bean id="sqlSessionFactory" class="org.mybatis.spring.SqlSessionFactoryBean"&gt;
+	&lt;property name="dataSource" ref="dataSource"/&gt;
+	&lt;property name="configLocation" value="classpath:META-INF/sqlmap/config/mybatis-config.xml"/&gt;
+&lt;/bean&gt;
+
+&lt;bean id="sessionTemplate" class="org.mybatis.spring.SqlSessionTemplate"&gt;
+	&lt;constructor-arg index="0" ref="sqlSessionFactory"/&gt;
+&lt;/bean&gt;
+</pre>
+
+
+#### 2-9. dao 인터페이스 만들고 dao만들기
 select 메소드는 return타임이 List<E> 이다.
 <pre>
 인터페이스 만들기
@@ -132,7 +148,7 @@ public class EmpDaoImpl implements EmpDao {
 
 }
 </pre>
-#### 2-9.
+
 #### 2-10.
 #### 2-8.
 #### 2-8.
