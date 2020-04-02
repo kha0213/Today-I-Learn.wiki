@@ -52,7 +52,7 @@ db.password=tiger
 ** 꼭 getter , setter, 매개변수 없는 생성자 만들자
 
 #### 2-6. mybatis-config.xml만들기
-<!DOCTYPE configuration
+&lt;!DOCTYPE configuration
   PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
-  "http://mybatis.org/dtd/mybatis-3-config.dtd">
+  "http://mybatis.org/dtd/mybatis-3-config.dtd"&gt;
 #### 2-7. mapper(emp.xml, dept.xml)만들기
