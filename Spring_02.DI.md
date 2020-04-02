@@ -59,4 +59,5 @@ ex) ArrayList&lt;String&gt; hobby 값을 bean에 넣고 싶으면
    &lt;/map&gt;
 &lt;/property&gt;
 </pre>
-이렇게 key, value 하나씩 넣어줘야 한다.
+이렇게 key, value 하나씩 넣어줘야 한다. <br>
+value는 ref로 객체를 넣어도 된다.
