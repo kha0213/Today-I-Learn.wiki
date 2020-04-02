@@ -7,23 +7,23 @@ MyBatis는 DB접근을 자바가 아닌 xml로 대체하도록 하는 라이브�
 ## 2. mybatis 진행 순서
 #### 2-1. pom.xml에 라이브러리 추가 
 <pre>
-<!-- JDBC template -->
-<dependency>
-	<groupId>org.springframework</groupId>
-	<artifactId>spring-jdbc</artifactId>
-	<version>4.1.4.RELEASE</version>
-</dependency>
-<!-- myBatis -->
-<dependency>
-	<groupId>org.mybatis</groupId>
-	<artifactId>mybatis</artifactId>
-	<version>3.2.8</version>
-</dependency>
-<dependency>
-	<groupId>org.mybatis</groupId>
-	<artifactId>mybatis-spring</artifactId>
-	<version>1.2.2</version>
-</dependency>
+&lt;!-- JDBC template --&gt;
+&lt;dependency&gt;
+	&lt;groupId&gt;org.springframework&lt;/groupId&gt;
+	&lt;artifactId&gt;spring-jdbc&lt;/artifactId&gt;
+	&lt;version&gt;4.1.4.RELEASE&lt;/version&gt;
+&lt;/dependency&gt;
+&lt;!-- myBatis --&gt;
+&lt;dependency&gt;
+	&lt;groupId&gt;org.mybatis&lt;/groupId&gt;
+	&lt;artifactId&gt;mybatis&lt;/artifactId&gt;
+	&lt;version&gt;3.2.8&lt;/version&gt;
+&lt;/dependency&gt;
+&lt;dependency&gt;
+	&lt;groupId&gt;org.mybatis&lt;/groupId&gt;
+	&lt;artifactId&gt;mybatis-spring&lt;/artifactId&gt;
+	&lt;version&gt;1.2.2&lt;/version&gt;
+&lt;/dependency&gt;
 </pre>
 #### 2-2. 
 #### 2-3. 
