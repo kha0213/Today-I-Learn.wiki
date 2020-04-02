@@ -15,20 +15,20 @@
 ## 2. bean추가
 <pre>
 servlet-context에 bean을 추가한다.
-<beans:bean id="mailSender"
-	class="org.springframework.mail.javamail.JavaMailSenderImpl">
-	<beans:property name="host" value="smtp.gmail.com"/>
-	<beans:property name="port" value="587"/>
-	<beans:property name="username" value="hybrid0506@gmail.com"/>
-	<beans:property name="password" value="0506hybrid"/>
-	<beans:property name="javaMailProperties">
-		<beans:props>
-			<beans:prop key="mail.smtp.auth">true</beans:prop>
-			<beans:prop key="mail.smtp.starttls.enable">true</beans:prop>
-			<beans:prop key="mail.debug">true</beans:prop>
-		</beans:props>
-	</beans:property>
-</beans:bean>
+&lt;beans:bean id="mailSender"
+	class="org.springframework.mail.javamail.JavaMailSenderImpl"&gt;
+	&lt;beans:property name="host" value="smtp.gmail.com"/&gt;
+	&lt;beans:property name="port" value="587"/&gt;
+	&lt;beans:property name="username" value="hybrid0506@gmail.com"/&gt;
+	&lt;beans:property name="password" value="0506hybrid"/&gt;
+	&lt;beans:property name="javaMailProperties"&gt;
+		&lt;beans:props&gt;
+			&lt;beans:prop key="mail.smtp.auth"&gt;true&lt;/beans:prop&gt;
+			&lt;beans:prop key="mail.smtp.starttls.enable"&gt;true&lt;/beans:prop&gt;
+			&lt;beans:prop key="mail.debug"&gt;true&lt;/beans:prop&gt;
+		&lt;/beans:props&gt;
+	&lt;/beans:property&gt;
+&lt;/beans:bean&gt;
 </pre>
 ## 3. text 메일 보내기
 
