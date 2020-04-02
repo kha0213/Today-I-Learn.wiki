@@ -15,11 +15,24 @@
 @Inject 
 - Autowired와 같은 객체 자동 주입 기능 (@Named(Value="")로 객체 판별 가능)
 
-@Controller - 클래스
--컨트롤러 객체임을 명시
+*****************************************************************
+@Component, @Service, @Controller, @Repository는 해당 클래스를 스프링컨테이너에
+bean으로 자동생성해주는 클래스로 기능은 비슷하나. 가독성면에서 따로 써준다.
+*****************************************************************
+@Component : 나머지 3개가 Component를 상속받았다고 생각하면 비슷하다.
+(Spring에서 관리되는 객체임을 표시하기 위해 사용하는 가장 기본적인 annotation이다. )
+(scan-auto-detection과 dependency injection을 사용하기 위해서 사용되는 가장 기본 어노테이션이다.)
+
+@Service : 해당 클래스가 서비스임을 명시. 기능은 Component와 같다
+
+@Controller : 해당 클래스가 컨트롤러임을 명시 
+(@RequestMapping 사용가능)
+
+@Repository : 해당 클래스가 데이터 저장하는 클래스 (보통 DAO에 쓴다.)
+(@Repository는 플랫폼 특정 exception을 잡아 Spring의 unchecked exception으로 뱉어내준다. )
 
 @RequestMapping -클래스, 메소드
--특정 URL에 매칭되는 클래스나 메소드임을 명시
+-특정 URL에 매칭되는 클래스나 메소드임을 명시(@Controller 밑에 사용)
 
 @RequestParam -파라미터
 -요청에서 특정한 파라미터 값을 찾아낼 때 사용
@@ -48,10 +61,6 @@
 @RequsetBody -파라미터
 -요청 문자열이 그대로 파라미터로 전달
 
-@Repository -클래스
--DAO 객체
 
-@Service - 클래스
--서비스 객체
 
 </pre>
