@@ -4,9 +4,30 @@
 [mybatis Mapper XML](https://sjh836.tistory.com/128?category=680970)<br>
 [mybatis 개념, 구조, api](https://sjh836.tistory.com/127?category=680970)<br>
 [mybatis와 spring연동(SqlSessionTemplate)](https://sjh836.tistory.com/130?category=680970)<br>
-## 1. mybatis 사용 이유
+## 0. mybatis 사용 이유
 MyBatis는 DB접근을 자바가 아닌 xml로 대체하도록 하는 라이브러리이다. SQL 코드를 자바코드와 분리시키는데 목적이 있다.
 
+## 1. mybatis Sql문 if
+[mybatis dynamic-sql document](https://mybatis.org/mybatis-3/ko/dynamic-sql.html)<br>
+[mybatis if문 정리](https://java119.tistory.com/42)<br>
+mybatis는 sql문을 동적으로 생성할 수 있다. 가장 많이 쓰이는 것이 if문이고<br>
+if문은 sql문에 연결해서 사용할 수 있다.<br>
+<pre>
+ex)
+&lt;select id="empList" parameterType="Emp" resultMap="EmpResult"&gt;
+	SELECT * FROM EMP WHERE 1=1
+	&lt;if test="ename!=null and ename!=''"&gt;
+	AND ENAME LIKE '%'||#{ename}||'%'
+	&lt;/if&gt;
+	&lt;if test="job!=null and job!=''"&gt;
+		AND JOB LIKE '%'||#{job}||'%'
+	&lt;/if&gt;
+	&lt;if test="deptno!=0"&gt;
+		AND DEPTNO = #{deptno}
+	&lt;/if&gt;
+&lt;/select&gt;
+</pre>
+이런식으로 연결해서 사용 할 수 있다.
 ## 2. mybatis 진행 순서
 #### 2-1. pom.xml에 라이브러리 추가 
 <pre>
