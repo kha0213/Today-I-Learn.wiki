@@ -111,8 +111,28 @@ mapper에 namespace는 2-6 configuration에 만든 alias를 입력하면 된다.
 resultMap id는 뒤에 select resultMap에 쓰이기 위해 만든것<br>
 resultMap type은 alias하여 간단히 작성하였다.<br>
 
-#### 2-8.
-#### 2-8.
-#### 2-8.
+#### 2-8. dao 인터페이스 만들고 dao만들기
+select 메소드는 return타임이 List<E> 이다.
+<pre>
+인터페이스 만들기
+public interface EmpDao {
+	public List<Emp> empList(Emp searchEmp);
+}
+</pre>
+<pre>
+@Repository
+public class EmpDaoImpl implements EmpDao {
+	@Autowired
+	private SqlSession sessionTemplate;
+	
+	@Override
+	public List<Emp> empList(Emp searchEmp) {
+		return sessionTemplate.selectList("empList", searchEmp);
+	}
+
+}
+</pre>
+#### 2-9.
+#### 2-10.
 #### 2-8.
 #### 2-8.
