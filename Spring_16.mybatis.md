@@ -12,6 +12,7 @@ MyBatis는 DB접근을 자바가 아닌 xml로 대체하도록 하는 라이브�
 [mybatis if문 정리](https://java119.tistory.com/42)<br>
 mybatis는 sql문을 동적으로 생성할 수 있다. 가장 많이 쓰이는 것이 if문이고<br>
 if문은 sql문에 연결해서 사용할 수 있다.<br>
+** #{}를 쓰는 이유는 파라미터가 자동적으로 파라미터 형태가 되어서 쿼리 주입을 예방 할 수 있다. **
 <pre>
 ex)
 &lt;select id="empList" parameterType="Emp" resultMap="EmpResult"&gt;
