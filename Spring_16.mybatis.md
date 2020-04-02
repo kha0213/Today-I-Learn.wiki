@@ -25,7 +25,11 @@ MyBatis는 DB접근을 자바가 아닌 xml로 대체하도록 하는 라이브�
 	&lt;version&gt;1.2.2&lt;/version&gt;
 &lt;/dependency&gt;
 </pre>
-#### 2-2. 
+#### 2-2. web.xml 처리
+<pre>
+1. 한글처리
+2. uri-pattern
+</pre>
 #### 2-3. 
 #### 2-4. 
 #### 2-5. 
