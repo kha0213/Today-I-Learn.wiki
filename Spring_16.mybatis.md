@@ -73,4 +73,37 @@ xml파일 처음에 꼭 입력해야한다.
 	&lt;/mappers&gt;
 &lt;/configuration&gt;
 </pre>
+typeAliases는 dto를 편하게 쓰기위해 alias를 준 것이고
+mappers로 쓸 xml을 모두 입력해야한다.
 #### 2-7. mapper(emp.xml, dept.xml)만들기
+mapper위에 configuration처럼 꼭 입력해야하는 3줄이 있다. 복사하자.
+<pre>
+&lt;!DOCTYPE mapper
+    PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+    "http://mybatis.org/dtd/mybatis-3-mapper.dtd"&gt;
+</pre>
+이후에 &lt;mapper&gt;를 만들고 그 안에 return받을 dto들과 sql문을 쓰자
+<pre>
+ex)
+&lt;mapper namespace="Emp"&gt;
+	&lt;resultMap type="Emp" id="EmpResult"&gt;
+		&lt;result property="empno" column="empno"/&gt;
+		&lt;result property="ename" column="ename"/&gt;
+		&lt;result property="job" column="job"/&gt;
+		&lt;result property="deptno" column="deptno"/&gt;
+	&lt;/resultMap&gt;
+	
+	&lt;select id="empList" parameterType="Emp" resultMap="EmpResult"&gt;
+		SELECT * FROM EMP WHERE 1=1
+		&lt;if test="ename!=null and ename!=''"&gt;
+			AND ENAME LIKE '%'||#{ename}||'%'
+		&lt;/if&gt;
+		&lt;if test="job!=null and job!=''"&gt;
+			AND JOB LIKE '%'||#{job}||'%'
+		&lt;/if&gt;
+		&lt;if test="deptno!=0"&gt;
+			AND DEPTNO = #{deptno}
+		&lt;/if&gt;
+	&lt;/select&gt;
+&lt;/mapper&gt;
+</pre>
