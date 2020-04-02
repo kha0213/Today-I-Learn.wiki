@@ -107,3 +107,12 @@ ex)
 	&lt;/select&gt;
 &lt;/mapper&gt;
 </pre>
+mapper에 namespace는 2-6 configuration에 만든 alias를 입력하면 된다.<br>
+resultMap id는 뒤에 select resultMap에 쓰이기 위해 만든것<br>
+resultMap type은 alias하여 간단히 작성하였다.<br>
+
+#### 2-8.
+#### 2-8.
+#### 2-8.
+#### 2-8.
+#### 2-8.
