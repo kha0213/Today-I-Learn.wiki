@@ -21,7 +21,7 @@ java Class에 setter 메소드를 설정 한 다음
 ## 3. Injection Collection
 collection은 value값을 직접 전달이 아닌 앞에 태그를 쓰고 전달해야한다.
 <br>
-1) List 타입 넣기
+
 <pre>
 1. &lt;list&gt; : java.util.List&lt;E&gt;
 Inner TagName : &lt;value&gt;
@@ -34,7 +34,9 @@ Inner TagName : &lt;value&gt;
 
 4. &lt;props&gt;  java.util.Properties
 Inner TagName : &lt;prop&gt;
-
+</pre>
+1) List 타입 넣기
+<pre>
 ex) ArrayList&lt;String&gt; hobby 값을 bean에 넣고 싶으면
 &lt;property name="hobby"&gt;
    &lt;list&gt;
@@ -44,3 +46,17 @@ ex) ArrayList&lt;String&gt; hobby 값을 bean에 넣고 싶으면
    &lt;/list&gt;
 &lt;/property&gt;
 </pre>
+2) Map 타입 넣기
+<pre>
+&lt;property name="hobby"&gt;
+   &lt;map&gt;
+      &lt;entry&gt;
+            &lt;key&gt;
+                   &lt;value&gt;야구&lt;/value&gt; // 키 값이 야구이다.
+            &lt;/key&gt;
+            &lt;value&gt;야구를 좋아해&lt;/value&gt; // value값이 "야구를 좋아해"이다
+      &lt;/entry&gt;
+   &lt;/map&gt;
+&lt;/property&gt;
+</pre>
+이렇게 key, value 하나씩 넣어줘야 한다.
