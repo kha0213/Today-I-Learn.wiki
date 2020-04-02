@@ -28,10 +28,25 @@ MyBatis는 DB접근을 자바가 아닌 xml로 대체하도록 하는 라이브�
 #### 2-2. web.xml 처리
 <pre>
 1. 한글처리
-2. uri-pattern
+2. uri-pattern(*.do)
 </pre>
-#### 2-3. 
-#### 2-4. 
+#### 2-3. db.properties생성 (db 환경설정)
+<pre>
+db.driverClassName=oracle.jdbc.driver.OracleDriver
+db.url=jdbc:oracle:thin:@localhost:1521:xe
+db.username=scott
+db.password=tiger
+</pre>
+#### 2-4. root-context.xml에 dataSource 빈생성
+<pre>
+&lt;context:property-placeholder location="classpath:META-INF/property/db.properties"/&gt;
+&lt;bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource"&gt;
+	&lt;property name="driverClassName" value="${db.driverClassName}"/&gt;
+	&lt;property name="url" value="${db.url}"/&gt;		
+	&lt;property name="username" value="${db.username}"/&gt;		
+	&lt;property name="password" value="${db.password}"/&gt;		
+&lt;/bean&gt;
+</pre>
 #### 2-5. 
 #### 2-6. 
 #### 2-7.
