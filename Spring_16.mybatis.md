@@ -51,8 +51,26 @@ db.password=tiger
 사용할 dto만들자 여기선 dept와 emp dto를 만들었다.<br>
 ** 꼭 getter , setter, 매개변수 없는 생성자 만들자
 
-#### 2-6. mybatis-config.xml만들기
+#### 2-6. configuration만들기(mybatis-config.xml으로 만듬)
+xml파일 처음에 꼭 입력해야한다.
+<pre>
 &lt;!DOCTYPE configuration
   PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
   "http://mybatis.org/dtd/mybatis-3-config.dtd"&gt;
+</pre>
+이 다음 &lt;configuration&gt;안에 여러 속성들을 정의한다.<br>
+여기선 &lt;typeAliases&gt;와 &lt;mappers&gt;를 하였다.
+<pre>
+&lt;configuration&gt;
+	&lt;typeAliases&gt;
+		&lt;typeAlias type="com.tj.ch17.dto.Dept" alias="Dept"/&gt;
+		&lt;typeAlias type="com.tj.ch17.dto.Emp" alias="Emp"/&gt;
+	&lt;/typeAliases&gt;
+	
+	&lt;mappers&gt;
+		&lt;mapper resource="META-INF/sqlmap/mappers/Dept.xml"/&gt;
+		&lt;mapper resource="META-INF/sqlmap/mappers/Emp.xml"/&gt;
+	&lt;/mappers&gt;
+&lt;/configuration&gt;
+</pre>
 #### 2-7. mapper(emp.xml, dept.xml)만들기
