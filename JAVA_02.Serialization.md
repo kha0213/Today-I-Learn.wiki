@@ -1,4 +1,4 @@
-200615 JAVA_02 Serialization
+200615 JAVA_02.Serialization
 ==========
 #### [Today_I_Learn으로 가기](https://github.com/kha0213/Today-I-Learn)
 ## 1. 직렬화(Serialization)
